@@ -1,8 +1,8 @@
 {
  "name": "JazbReach جذب ريتش — وكالة تسويق وإعلانات",
  "short_name": "JazbReach",
- "start_url": "/",
- "scope": "/",
+ "start_url": "/jazbreach/",
+ "scope": "/jazbreach/",
  "display": "standalone",
  "dir": "rtl",
  "lang": "ar",
@@ -10,17 +10,17 @@
  "background_color": "#0B3B37",
  "icons": [
   {
-   "src": "/icons/icon-192.png",
+   "src": "/jazbreach/icons/icon-192.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "/icons/icon-512.png",
+   "src": "/jazbreach/icons/icon-512.png",
    "sizes": "512x512",
    "type": "image/png"
   },
   {
-   "src": "/icons/icon-512.png",
+   "src": "/jazbreach/icons/icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
