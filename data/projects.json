@@ -1,0 +1,98 @@
+[
+ {
+  "slug": "thiqa-academy",
+  "status": "active",
+  "name_ar": "أكاديمية ثقة",
+  "name_en": "Thiqa Academy",
+  "audience_ar": "طلاب وأولياء أمور من غير الناطقين بالعربية يريدون تعلّم القرآن الكريم واللغة العربية في دروس حية فردية (1-to-1).",
+  "audience_en": "Students and parents who are non-native Arabic speakers wanting to learn the Qur'an and Arabic in live one-to-one lessons.",
+  "desc_ar": "أكاديمية لتعليم القرآن الكريم والعربية لغير الناطقين بها — دروس حية فردية، 7 مسارات و82 دورة و831 درسًا.",
+  "desc_en": "An academy teaching the Qur'an and Arabic to non-native speakers — live one-to-one lessons, 7 tracks, 82 courses and 831 lessons.",
+  "services_ar": [
+   "إنتاج محتوى بصوت الأكاديمية وهويتها",
+   "إدارة قنواتها الموثقة ونشر مجدول بعد اعتماد المالك",
+   "تجهيز حملات إعلانية عند اعتماد ميزانية مستقلة لكل حملة",
+   "تقرير قياس شهري"
+  ],
+  "services_en": [
+   "Content production in the academy's own voice and identity",
+   "Managing its documented channels with scheduled publishing after the owner's approval",
+   "Preparing ad campaigns when a separate budget is approved for each campaign",
+   "A monthly measurement report"
+  ],
+  "window_ar": "الموقع الحي thiqaacademy.com، والبريد الرسمي الظاهر على الموقع، وسناب شات @thiqaacademy — وهو الحساب الاجتماعي الموثق الوحيد للأكاديمية؛ لا ندّعي أي حسابات أخرى لها.",
+  "window_en": "The live website thiqaacademy.com, the official email shown on the site, and Snapchat @thiqaacademy — the academy's only confirmed social account; we claim no other accounts for it.",
+  "url": "https://thiqaacademy.com/"
+ },
+ {
+  "slug": "waytonoor",
+  "status": "active",
+  "name_ar": "طريق النور",
+  "name_en": "WayToNoor",
+  "audience_ar": "جمهور عربي ومسلم يبحث عن محتوى إسلامي وتعليمي مجاني منظم.",
+  "audience_en": "An Arabic and Muslim audience looking for organised, free Islamic and educational content.",
+  "desc_ar": "منصة محتوى إسلامي وتعليمي مجاني بالعربية والإنجليزية — 301 صفحة.",
+  "desc_en": "A free Islamic and educational content platform in Arabic and English — 301 pages.",
+  "services_ar": [
+   "إنتاج مقتطفات ومحتوى تعريفي بوحدات المنصة بصوتها",
+   "إدارة قنواتها الموثقة ونشر عضوي مجدول بعد اعتماد المالك",
+   "قياس الوصول والتفاعل من تحليلات الموقع القائمة",
+   "تقرير قياس شهري"
+  ],
+  "services_en": [
+   "Producing excerpts and introductory content for the platform's units in its own voice",
+   "Managing its documented channels with scheduled organic publishing after the owner's approval",
+   "Measuring reach and engagement from the site's existing analytics",
+   "A monthly measurement report"
+  ],
+  "window_ar": "الموقع الحي waytonoor.com بمحتواه العربي والإنجليزي (301 صفحة)، وزر واتساب موحّد للتواصل.",
+  "window_en": "The live website waytonoor.com with its Arabic and English content (301 pages), and a unified WhatsApp contact button.",
+  "url": "https://waytonoor.com/"
+ },
+ {
+  "slug": "darview",
+  "status": "active",
+  "name_ar": "دار ڤيو",
+  "name_en": "DarView",
+  "audience_ar": "عملاء تصميم معماري وداخلي في مصر والسعودية (شقق، فلل، كافيهات).",
+  "audience_en": "Architectural and interior design clients in Egypt and Saudi Arabia (apartments, villas, cafés).",
+  "desc_ar": "خدمة تصميم معماري وداخلي بنموذج استقبال تفاعلي: استقبال طلبات وحاسبة وبريد رسمي مفعّل، ونسخة تجريبية (Demo) عامة تشرح التجربة.",
+  "desc_en": "An architectural and interior design service with an interactive intake experience: request intake, a calculator and an activated official email, plus a public demo version that explains the experience.",
+  "services_ar": [
+   "إنتاج محتوى بصري وتعليمي عن مراحل التصميم بصوت الخدمة",
+   "إدارة قنواتها الموثقة ونشر مجدول بعد اعتماد المالك",
+   "تجهيز حملات إعلانية عند اعتماد ميزانية مستقلة لكل حملة",
+   "تقرير قياس شهري"
+  ],
+  "services_en": [
+   "Producing visual and educational content about design stages in the service's own voice",
+   "Managing its documented channels with scheduled publishing after the owner's approval",
+   "Preparing ad campaigns when a separate budget is approved for each campaign",
+   "A monthly measurement report"
+  ],
+  "window_ar": "تطبيق الاستقبال الحي مع الحاسبة والبريد الرسمي المفعّل في نموذج الطلب، ونسخة Demo عامة بسيناريوهات وهمية معلنة بوضوح.",
+  "window_en": "The live intake app with the calculator and the official email activated in the request form, plus a public demo version with clearly labelled fictitious scenarios.",
+  "url": "https://engabdelmonie.github.io/darview/"
+ },
+ {
+  "slug": "content-studio",
+  "status": "coming",
+  "name_ar": "استوديو المحتوى",
+  "name_en": "Content Studio",
+  "audience_ar": "أكاديميات ومنصات تعليم وصنّاع محتوى يحتاجون إنتاج وسائط كخدمة مُدارة.",
+  "audience_en": "Academies, education platforms and content creators who need media production as a managed service.",
+  "desc_ar": "خدمة إنتاج وسائط مُدارة: تعليق صوتي وفيديو وتصميم وبودكاست. حالته في مجموعة مشاريعنا: التالي/قريبًا — يبدأ تسويقه من عينات شغل المشاريع الأولى.",
+  "desc_en": "A managed media production service: voice-over, video, design and podcasts. Its status in our project group: next / coming soon — its marketing starts from work samples of the first projects.",
+  "services_ar": [
+   "يُجهَّز له: دليل صوت وهوية وخطة إطلاق",
+   "يُجهَّز له: عينات إنتاج من شغل المشاريع الداخلية بعد اعتماد المالك"
+  ],
+  "services_en": [
+   "Being prepared: a voice and identity guide and a launch plan",
+   "Being prepared: production samples from internal project work, after the owner's approval"
+  ],
+  "window_ar": "صفحة الاستقبال العامة للتطبيق تعمل وتعرض نموذج طلب الخدمة.",
+  "window_en": "The app's public intake page is live and shows the service request form.",
+  "url": "https://engabdelmonie.github.io/content-studio/"
+ }
+]

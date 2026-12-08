@@ -1,0 +1,525 @@
+[
+ {
+  "slug": "local-services",
+  "name_ar": "الخدمات المحلية والمهنية",
+  "name_en": "Local & Professional Services",
+  "pain_ar": "عميلك يبحث عنك وقت الحاجة على Google والخرائط — وإن لم يجدك أو وجد ملفًا ناقصًا اختار من ظهر قبلك وردّ أسرع.",
+  "pain_en": "Your customer searches for you on Google and Maps at the moment of need — if you are not there, or your profile is incomplete, they pick whoever appeared first and replied faster.",
+  "pains_ar": [
+   "طلب متقطع وموسمي، والعميل يختار من يظهر أولًا على الخريطة لا الأفضل مهنيًا",
+   "صاحب الخدمة هو الفني نفسه غالبًا، فلا وقت عنده للنشر أو الرد المنظم",
+   "تقييمات قليلة أو بلا ردود تجعل نشاطًا جيدًا يبدو مهملًا أمام المنافسين"
+  ],
+  "pains_en": [
+   "Enquiries are seasonal and sporadic, and customers choose whoever appears first on the map, not the best professional",
+   "The owner is often the technician, with no time to publish or reply in an organised way",
+   "Few reviews, or reviews with no replies, make a good business look neglected next to competitors"
+  ],
+  "platforms_ar": "بحث Google وخرائط Google وملف النشاط أولًا، ثم واتساب لطلب الخدمة وحجز الموعد، وإنستجرام/TikTok لأعمال قبل/بعد في الخدمات البصرية.",
+  "platforms_en": "Google Search, Google Maps and the Business Profile first, then WhatsApp to request the service and book, and Instagram/TikTok for before/after work in visual services.",
+  "offer_ar": "ابدأ بباقة انطلاق 1,499 ر.س/شهر: ملف Google مضبوط بالكامل + نظام تقييمات + رابط واتساب في كل نقطة ظهور، ثم إعلانات Google عند موسم الذروة.",
+  "offer_en": "Start with the Starter package at SAR 1,499/month: a fully set-up Google profile + a review system + a WhatsApp link at every point of presence, then Google Ads at peak season.",
+  "package_ar": "باقة انطلاق — 1,499 ر.س/شهر",
+  "package_en": "Starter package — SAR 1,499/month",
+  "funnel_ar": [
+   "بحث العميل «خدمة + حي/مدينة» على Google أو الخرائط",
+   "ملف نشاط مكتمل: فئة صحيحة وساعات دقيقة وصور حقيقية وتقييمات مردود عليها",
+   "نقرة اتصال أو واتساب مباشرة من الملف",
+   "محادثة بقالب سريع: المشكلة والحي والموعد — ثم عرض موعدين محددين",
+   "تأكيد قبل الزيارة، وطلب تقييم برابط قصير بعد إتمام الخدمة"
+  ],
+  "funnel_en": [
+   "The customer searches “service + district/city” on Google or Maps",
+   "A complete Business Profile: correct category, accurate hours, real photos and reviews with replies",
+   "A call or WhatsApp tap directly from the profile",
+   "A fast-template chat: problem, district and timing — then two specific appointment options",
+   "Confirmation before the visit, and a short-link review request after the job is done"
+  ],
+  "kpi_ar": "عدد طلبات الخدمة المؤكدة من القنوات الرقمية شهريًا (مكالمات ومحادثات واتساب تحوّلت لحجز)، ومتوسط زمن أول رد.",
+  "kpi_en": "Confirmed service requests from digital channels per month (calls and WhatsApp chats that became bookings), and average first-response time.",
+  "avoid_ar": "لا تحشُ اسم نشاطك في Google بكلمات مفتاحية مثل «أفضل سباك بالرياض» — مخالفة قد توقف ملفك. ولا نشغّل إعلانًا وهاتفك لا يرد وقت الذروة.",
+  "avoid_en": "Never stuff your Google business name with keywords such as “best plumber in Riyadh” — a violation that can suspend your profile. And we never run ads while your phone goes unanswered at peak times.",
+  "services": [
+   "google-ads",
+   "google-profile",
+   "websites",
+   "seo"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل أحتاج موقعًا إلكترونيًا من أول يوم؟",
+    "a": "لا بالضرورة. نبدأ بملف Google وروابط واتساب لأنها نقطة القرار الأولى لعميل الخدمة المحلية، ونرشّح الموقع عندما تحتاج صفحات منفصلة لكل خدمة رئيسية."
+   },
+   {
+    "q": "هل تضمنون الظهور أولًا على الخريطة؟",
+    "a": "لا، ولا يستطيع أحد صادق أن يضمن ترتيبًا. نلتزم بضبط الملف كاملًا وبناء التقييمات والرد عليها وقياس المكالمات والطلبات الواردة منه."
+   },
+   {
+    "q": "مهنتي منظمة (محاماة/محاسبة) — هل توجد قيود على إعلاني؟",
+    "a": "قد توجد قواعد إعلان خاصة بمهنتك. نسألك عن نظام مهنتك ونتحقق قبل أي إعلان، ولا ننشر ما لم نتأكد من جوازه."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do I need a website from day one?",
+    "a": "Not necessarily. We start with the Google profile and WhatsApp links because they are the local customer's first decision point, and we recommend a website when you need separate pages for each main service."
+   },
+   {
+    "q": "Do you guarantee appearing first on the map?",
+    "a": "No, and no honest provider can guarantee a ranking. We commit to fully setting up the profile, building and replying to reviews, and measuring the calls and requests it produces."
+   },
+   {
+    "q": "My profession is regulated (law/accounting) — are there limits on my advertising?",
+    "a": "Your profession may have its own advertising rules. We ask about your profession's regulations and verify before any ad, and we publish nothing until we are sure it is permitted."
+   }
+  ]
+ },
+ {
+  "slug": "restaurants",
+  "name_ar": "المطاعم والكافيهات",
+  "name_en": "Restaurants & Cafés",
+  "pain_ar": "طاولات فارغة في أوقات تعرفها جيدًا، واعتماد على تطبيقات التوصيل بعمولاتها، وجار قريب يملأ مكانه بصور وفيديوهات أفضل — لا بالضرورة بأكل أفضل.",
+  "pain_en": "Empty tables at times you know well, dependence on delivery apps and their commissions, and a nearby competitor filling seats with better photos and videos — not necessarily better food.",
+  "pains_ar": [
+   "أيام وأوقات هادئة بلا طلبات رغم جودة الأكل والمكان",
+   "المحتوى سريع الذوبان: منشور اليوم يُنسى غدًا إن لم يكن إيقاعًا أسبوعيًا ثابتًا",
+   "عميل يكتشفك على الفيديو ثم لا يجد ملف خرائط مضبوطًا أو تقييمات مردودًا عليها فيذهب لغيرك"
+  ],
+  "pains_en": [
+   "Quiet days and hours with no orders despite good food and a good place",
+   "Content melts fast: today's post is forgotten tomorrow unless it is a steady weekly rhythm",
+   "A customer discovers you on video, then finds an untidy Maps profile or unanswered reviews and goes elsewhere"
+  ],
+  "platforms_ar": "TikTok وسناب شات لاكتشاف الأصناف بالفيديو القصير، وخرائط Google وملف النشاط لقرار «قريب مني»، وإنستجرام للهوية والأجواء وإعادة الاستهداف.",
+  "platforms_en": "TikTok and Snapchat for discovering dishes through short video, Google Maps and the Business Profile for the “near me” decision, and Instagram for identity, atmosphere and retargeting.",
+  "offer_ar": "باقة انطلاق 1,499 ر.س/شهر لفرع واحد: صنف بطل واحد يُصوَّر ويُعلن عنه + ملف خرائط مضبوط، وباقة نمو تضيف إعلانات نطاق جغرافي حول فرعك وعروض أوقات هادئة توجّه الطلب لواتساب.",
+  "offer_en": "The Starter package at SAR 1,499/month for one branch: one hero dish filmed and promoted + a tidy Maps profile. Growth adds geo-targeted ads around your branch and quiet-hours offers that route orders to WhatsApp.",
+  "package_ar": "باقة انطلاق — 1,499 ر.س/شهر (ونمو 2,999 ر.س عند إضافة الإعلانات)",
+  "package_en": "Starter package — SAR 1,499/month (Growth SAR 2,999 when ads are added)",
+  "funnel_ar": [
+   "فيديو عمودي قصير قريب للصنف البطل: سحب جبن أو سكب قهوة أو يد الشيف",
+   "تحقق العميل على خرائط Google: صور حديثة ومنيو وساعات صحيحة وتقييمات مردود عليها",
+   "إعلان محلي بنطاق حول الفرع بعرض محدد بوقت (غداء عمل أو صنف جديد)",
+   "طلب أو حجز عبر واتساب: طاولة أو طلب مسبق للاستلام أو مناسبات",
+   "داخل المطعم: QR على الطاولة لطلب التقييم والانضمام لقائمة واتساب بموافقة العميل، ثم عروض عودة وولاء بسيطة"
+  ],
+  "funnel_en": [
+   "A short vertical close-up video of the hero dish: a cheese pull, a coffee pour, the chef's hands",
+   "The customer checks Google Maps: fresh photos, a menu, correct hours and reviews with replies",
+   "A local ad around the branch with a time-bound offer (business lunch or a new dish)",
+   "Ordering or booking on WhatsApp: a table, a pre-order for pickup, or events",
+   "In-store: a table QR for a review request and joining the WhatsApp list with the customer's consent, then simple return and loyalty offers"
+  ],
+  "kpi_ar": "عدد الزيارات والطلبات المنسوبة لكل فرع أسبوعيًا: مكالمات واتجاهات من ملف الخرائط + طلبات واتساب المباشرة + متوسط قيمة الطلب.",
+  "kpi_en": "Visits and orders attributed to each branch per week: calls and directions from the Maps profile + direct WhatsApp orders + average order value.",
+  "avoid_ar": "لا تعتمد على فيديو واحد ينتشر ثم يمرّ الزبائن على ملف خرائط مهمل. ولا مؤثر بلا كود أو عرض خاص قابل للقياس، ولا تجاهل للتقييمات السلبية.",
+  "avoid_en": "Do not rely on one viral video while customers land on a neglected Maps profile. No influencer without a measurable code or special offer, and never ignore negative reviews.",
+  "services": [
+   "social-media",
+   "video-editing",
+   "google-profile"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تصوّرون الأطباق بأنفسكم؟",
+    "a": "لا حضور ميداني عندنا. نعطيك بطاقة تصوير دقيقة بهاتفك (زوايا وإضاءة وتوقيت)، ونحرّر نحن المادة ونبني منها المحتوى والإعلانات."
+   },
+   {
+    "q": "هل الهدف أن نستغني عن تطبيقات التوصيل؟",
+    "a": "الهدف زيادة الطلب المباشر (واتساب وزيارات) مع الوقت لتخفيف الاعتماد نسبيًا، دون أن نعدك بنسبة محددة أو بإلغاء قناة تبيع لك اليوم."
+   },
+   {
+    "q": "كم فرعًا تغطي الباقة؟",
+    "a": "السعر المعلن لنشاط بفرع واحد أساسًا؛ الفروع الإضافية تُسعَّر في عرض مكتوب حسب حجم العمل لكل فرع قبل البدء."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you film the dishes yourselves?",
+    "a": "We have no on-location presence. We give you a precise phone-filming card (angles, lighting, timing), and we edit the footage and build the content and ads from it."
+   },
+   {
+    "q": "Is the goal to drop delivery apps?",
+    "a": "The goal is to grow direct orders (WhatsApp and visits) over time and reduce relative dependence, without promising you a specific percentage or dropping a channel that sells for you today."
+   },
+   {
+    "q": "How many branches does the package cover?",
+    "a": "The published price is basically for a single-branch business; additional branches are priced in a written quote based on the work per branch, before we start."
+   }
+  ]
+ },
+ {
+  "slug": "clinics",
+  "name_ar": "العيادات والصحة",
+  "name_en": "Clinics & Healthcare",
+  "pain_ar": "كراسٍ فارغة في أوقات معينة، ومرضى يحجزون ولا يحضرون، ورسائل «بكم؟» لا تتحول إلى حجوزات — وأنت مقيّد بقواعد إعلان صحي لا تسمح لك بما يفعله أي متجر.",
+  "pain_en": "Empty chairs at certain times, patients who book and do not show up, and “how much?” messages that never become bookings — while you are bound by health advertising rules that do not allow what any shop can do.",
+  "pains_ar": [
+   "المريض يبحث لحظة الحاجة على Google والخرائط، ومن لا يظهر في النتائج الأولى لا يدخل المقارنة أصلًا",
+   "حجوزات تُؤخذ ثم لا يحضر أصحابها، فتضيع ساعات طبية غالية",
+   "أسئلة سعر متكررة بلا مسار حجز سريع وتأكيد وتذكير منظم"
+  ],
+  "pains_en": [
+   "The patient searches at the moment of need on Google and Maps, and whoever is not in the top results never enters the comparison",
+   "Bookings are taken and then not attended, wasting expensive clinical hours",
+   "Repeated price questions with no fast booking path, confirmation and organised reminders"
+  ],
+  "platforms_ar": "Google والخرائط وملف النشاط أولًا لحظة الحاجة، وإنستجرام (وسناب شات/تيك توك للتخصصات البصرية) للثقة والتعريف بالطبيب، وفيسبوك بقوة في مصر، وواتساب للحجز والتأكيد والتذكير.",
+  "platforms_en": "Google, Maps and the Business Profile first at the moment of need, Instagram (and Snapchat/TikTok for visual specialties) for trust and introducing the doctor, Facebook strongly in Egypt, and WhatsApp for booking, confirmation and reminders.",
+  "offer_ar": "باقة نمو 2,999 ر.س/شهر كنقطة بداية واقعية: تثبيت الظهور المحلي + صفحة لكل خدمة رئيسية + مسار حجز واتساب مع تذكير يقلل عدم الحضور، مع إدارة ملف Google أو السمعة الموسّعة (799 ر.س/شهر) حسب حاجتك.",
+  "offer_en": "The Growth package at SAR 2,999/month as a realistic starting point: fixing local visibility + a page for each main service + a WhatsApp booking path with reminders that reduce no-shows, with Google Profile management or Extended Reputation (SAR 799/month) as needed.",
+  "package_ar": "باقة نمو — 2,999 ر.س/شهر",
+  "package_en": "Growth package — SAR 2,999/month",
+  "funnel_ar": [
+   "أول لمسة: بحث Google/خرائط لحظة الحاجة، أو فيديو قصير للطبيب يشرح خدمة واحدة بلغة بسيطة",
+   "صفحة الخدمة تجيب: ماذا تشمل؟ من الطبيب وما ترخيصه؟ السعر أو نطاقه؟ وكيف أحجز؟",
+   "محادثة واتساب برد سريع في أوقات العمل ورد مهذب خارجها يعد بموعد رد محدد",
+   "حجز بعرض موعدين محددين وتأكيد فوري بالاسم والخدمة والفرع",
+   "تذكير قبل الموعد بيوم، وبعد الزيارة طلب تقييم Google والرد على كل تقييم دون أي تفاصيل طبية"
+  ],
+  "funnel_en": [
+   "First touch: a Google/Maps search at the moment of need, or a short video of the doctor explaining one service in plain language",
+   "The service page answers: what does it include? Who is the doctor and what is their licence? The price or its range? How do I book?",
+   "A WhatsApp chat with a fast reply in working hours and a polite out-of-hours reply promising a specific response time",
+   "Booking with two specific appointment options and instant confirmation with name, service and branch",
+   "A reminder the day before, and after the visit a Google review request and a reply to every review with no medical details"
+  ],
+  "kpi_ar": "تكلفة الحجز المؤكد الذي حضر صاحبه فعليًا، ونسبة الحضور. لا نعدّ رسائل واتساب الرخيصة نجاحًا إن لم تتحول إلى حجوزات حاضرة.",
+  "kpi_en": "The cost of a confirmed booking that was actually attended, and the attendance rate. Cheap WhatsApp chats that do not become attended bookings are not counted as success.",
+  "avoid_ar": "ممنوع نشر أي إعلان صحي قبل موافقة الجهة المختصة عليه — جدولنا الزمني يحسب وقت الموافقة من البداية. وممنوع وعود النتائج أو صور «قبل/بعد» خارج الضوابط؛ المخالفة تعرّض ترخيص منشأتك للخطر لا حساب الإعلان فقط.",
+  "avoid_en": "Never publish any health ad before the competent authority approves it — our timeline counts approval time from the start. No promises of results and no “before/after” images outside the rules; a violation endangers your facility's licence, not just the ad account.",
+  "services": [
+   "google-profile",
+   "reputation-plus",
+   "google-ads",
+   "whatsapp-crm-automation"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تحتاج إعلاناتنا الصحية موافقة قبل النشر؟",
+    "a": "نعم. كل مادة إعلانية صحية تُجهَّز وتُعرض للموافقة النظامية المطلوبة قبل نشرها، ونبني الجدول الزمني على ذلك — لا اختصار في هذه الخطوة أبدًا."
+   },
+   {
+    "q": "هل تضمنون عدد حجوزات شهريًا؟",
+    "a": "لا. نلتزم بالظهور المحلي وصفحات الخدمات ومسار الحجز والتذكير والتقارير بالحجوزات والحضور؛ عدد الحجوزات يتأثر أيضًا بتخصصك وأسعارك وفريق الاستقبال عندك."
+   },
+   {
+    "q": "من يراجع المحتوى الطبي قبل نشره؟",
+    "a": "طبيبك أو مسؤولك الطبي يراجع أي محتوى طبي قبل النشر، ونحن نراجع الصياغة والالتزام بقواعد الإعلان الصحي."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do our health ads need approval before publishing?",
+    "a": "Yes. Every health advertising material is prepared and submitted for the required regulatory approval before it is published, and we build the timeline around that — this step is never skipped."
+   },
+   {
+    "q": "Do you guarantee a number of bookings per month?",
+    "a": "No. We commit to local visibility, service pages, the booking and reminder path, and reports on bookings and attendance; the number of bookings also depends on your specialty, prices and reception team."
+   },
+   {
+    "q": "Who reviews medical content before it is published?",
+    "a": "Your doctor or medical lead reviews any medical content before publishing, and we review the wording and compliance with health advertising rules."
+   }
+  ]
+ },
+ {
+  "slug": "education",
+  "name_ar": "التعليم والأكاديميات",
+  "name_en": "Education & Academies",
+  "pain_ar": "استفسارات كثيرة وتسجيلات قليلة: الناس تسأل عن السعر ثم تختفي، لأن قرار التعليم قرار ثقة وفترة تفكير — وغالبًا يدفع شخص ويتعلم شخص آخر.",
+  "pain_en": "Many enquiries and few enrolments: people ask about the price then disappear, because education is a trust decision with a thinking period — and often one person pays while another learns.",
+  "pains_ar": [
+   "حصص تجريبية تمتلئ ولا تتحول إلى اشتراكات مدفوعة",
+   "تسجيل موسمي حول الدفعات، وحملة بنفس الإيقاع طوال السنة فتصرف في غير وقتها",
+   "منافسة أسماء راسخة على الثقة لا على السعر، بلا خطوة أولى منخفضة المخاطرة عندك"
+  ],
+  "pains_en": [
+   "Trial classes fill up and never convert into paid subscriptions",
+   "Enrolment is seasonal around cohorts, while a flat year-round campaign spends at the wrong times",
+   "Established names compete on trust, not price, while you offer no low-risk first step"
+  ],
+  "platforms_ar": "فيسبوك أولًا في مصر، ويوتيوب وتيك توك لمقاطع تعليمية قصيرة تثبت مستوى المعلم، وإنستجرام وسناب شات في السعودية والخليج، وجوجل لمن يبحث باسم مهارة.",
+  "platforms_en": "Facebook first in Egypt, YouTube and TikTok for short teaching clips that prove the teacher's level, Instagram and Snapchat in Saudi Arabia and the Gulf, and Google for skill-name searches.",
+  "offer_ar": "باقة نمو 2,999 ر.س/شهر: حصة أو تقييم مجاني كخطوة أولى + حملة تسجيل لدفعة محددة بتاريخ إغلاق حقيقي + متابعة واتساب منظمة للمترددين، وباقة إطلاق منتج/خدمة (2,999 ر.س مرة واحدة) عند إطلاق دورة جديدة.",
+  "offer_en": "The Growth package at SAR 2,999/month: a free trial class or assessment as a first step + an enrolment campaign for a specific cohort with a real closing date + organised WhatsApp follow-up for the hesitant, and the Product/Service Launch package (SAR 2,999 one-off) when launching a new course.",
+  "package_ar": "باقة نمو — 2,999 ر.س/شهر",
+  "package_en": "Growth package — SAR 2,999/month",
+  "funnel_ar": [
+   "مقطع تعليمي قصير يحل مشكلة صغيرة كاملة، باسم المعلم ووجهه",
+   "هدية مجانية مقابل رقم واتساب: ملف ملخص أو درس تجريبي أو اختبار تحديد مستوى",
+   "سلسلة رسائل واتساب قصيرة باشتراك واضح: قصة طالب وإجابة عن اعتراض شائع ودعوة لجلسة حية",
+   "جلسة حية أو تجريبية بموعد محدد وتذكير قبلها بيوم وبساعة",
+   "صفحة تسجيل بنتيجة محددة ومنهج ومعلم وسعر وموعد إغلاق دفعة، ثم إغلاق عبر واتساب برابط دفع وتأكيد فوري"
+  ],
+  "funnel_en": [
+   "A short teaching clip that fully solves one small problem, with the teacher's name and face",
+   "A free gift in exchange for a WhatsApp number: a summary file, a trial lesson or a placement test",
+   "A short WhatsApp message series with clear opt-in: a student story, an answer to a common objection, and an invitation to a live session",
+   "A live or trial session at a set time, with reminders a day and an hour before",
+   "An enrolment page with a specific outcome, curriculum, teacher, price and cohort closing date, then closing on WhatsApp with a payment link and instant confirmation"
+  ],
+  "kpi_ar": "تكلفة التسجيل المدفوع (لا تكلفة العميل المحتمل)، ونسبة حضور الحصة التجريبية ممن حجزوها كمؤشر مساعد.",
+  "kpi_en": "Cost per paid enrolment (not cost per lead), with trial-class attendance rate of those who booked as a supporting indicator.",
+  "avoid_ar": "لا تبع كورسًا غاليًا من إعلان بارد مباشرة بلا خطوة ثقة، ولا تعدّ كل من ملأ نموذجًا نجاحًا بينما المقاعد فارغة.",
+  "avoid_en": "Do not sell an expensive course directly from a cold ad with no trust step, and do not count every form filler as success while seats stay empty.",
+  "services": [
+   "product-launch",
+   "youtube-ads",
+   "meta-ads",
+   "seo"
+  ],
+  "faqs_ar": [
+   {
+    "q": "لماذا خطوة مجانية أولى بدل البيع المباشر؟",
+    "a": "لأن قرار التعليم قرار ثقة. حصة تجريبية أو تقييم مجاني يثبت مستوى المعلم ويحوّل السؤال عن السعر إلى تجربة حقيقية — ثم يُقاس التسجيل المدفوع لا عدد الاستفسارات."
+   },
+   {
+    "q": "هل تضمنون عدد تسجيلات في الدفعة؟",
+    "a": "لا. نلتزم بالحملة والمحتوى والمتابعة والتقارير حتى التسجيل المدفوع؛ التسجيل يتأثر أيضًا بمنهجك وسعرك ومواعيد دفعتك."
+   },
+   {
+    "q": "متى نبدأ الحملة قبل الدفعة؟",
+    "a": "قبل بداية الدفعة بأسابيع كافية لبناء الثقة والتسخين، لا قبلها بأيام — ونخطط التقويم معك من التدقيق المجاني."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why a free first step instead of direct selling?",
+    "a": "Because education is a trust decision. A trial class or free assessment proves the teacher's level and turns a price question into a real experience — then we measure paid enrolments, not enquiry counts."
+   },
+   {
+    "q": "Do you guarantee a number of enrolments per cohort?",
+    "a": "No. We commit to the campaign, content, follow-up and reporting through to paid enrolment; enrolment also depends on your curriculum, price and cohort dates."
+   },
+   {
+    "q": "When should we start before a cohort?",
+    "a": "Weeks before the cohort starts — enough time to build trust and warm up the audience, not days before — and we plan the calendar with you from the free audit."
+   }
+  ]
+ },
+ {
+  "slug": "ecommerce",
+  "name_ar": "المتاجر والمنتجات",
+  "name_en": "E-commerce & Products",
+  "pain_ar": "زوار لا يشترون وسلال متروكة وإعلانات تأكل هامش الربح — المشتري موجود والمنافسة شرسة، والمشكلة في تحويل الزائر إلى طلب مُسلّم.",
+  "pain_en": "Visitors who do not buy, abandoned carts and ads eating the profit margin — the buyer exists and competition is fierce; the problem is converting a visitor into a delivered order.",
+  "pains_ar": [
+   "زيارات للمتجر بلا طلبات، وصفحة منتج لا تجيب عن السعر والشحن والإرجاع بوضوح",
+   "سلال متروكة بلا متابعة، وطلبات دفع عند الاستلام تتحول إلى مرتجعات",
+   "ميزانية صغيرة موزعة على منتجات ومنصات كثيرة فلا يتعلم أي إعلان"
+  ],
+  "pains_en": [
+   "Store visits with no orders, and a product page that does not clearly answer price, shipping and returns",
+   "Abandoned carts with no follow-up, and cash-on-delivery orders turning into returns",
+   "A small budget spread across many products and platforms so no ad ever learns"
+  ],
+  "platforms_ar": "Meta وGoogle معًا (كتالوج وتغذية منتجات وإعادة استهداف)، وتيك توك وسناب شات للاكتشاف بالفيديو القصير في السعودية، وفيسبوك أولًا في مصر.",
+  "platforms_en": "Meta and Google together (catalogue, product feeds and retargeting), TikTok and Snapchat for short-video discovery in Saudi Arabia, and Facebook first in Egypt.",
+  "offer_ar": "خدمة إدارة حملات متجر إلكتروني 2,499 ر.س/شهر: Meta وGoogle بهدف شراء لا زيارات + إعادة استهداف السلة المتروكة + تقرير مبيعات شهري بما صُرف وما تحقق من طلبات.",
+  "offer_en": "E-commerce Campaign Management at SAR 2,499/month: Meta and Google optimised for purchases, not visits + abandoned-cart retargeting + a monthly sales report of spend versus orders produced.",
+  "package_ar": "إدارة حملات متجر إلكتروني — 2,499 ر.س/شهر",
+  "package_en": "E-commerce Campaign Management — SAR 2,499/month",
+  "funnel_ar": [
+   "فيديو قصير يري المنتج في الاستخدام الحقيقي — لا صورة كتالوج ثابتة",
+   "نقرة إلى صفحة المنتج نفسه في متجرك مع تتبّع مثبت، أو زر واتساب لمنتجات تحتاج سؤالًا قبل الشراء",
+   "صفحة منتج بسعر واضح وشحن وإرجاع مكتوبين ببساطة ووسائل دفع إلكترونية ظاهرة",
+   "سلة متروكة: رسالة واتساب واحدة مهذبة خلال ساعات بموافقة العميل، فيها رابط إتمام",
+   "تأكيد طلبات الدفع عند الاستلام قبل الشحن، ثم طلب تقييم وعرض إعادة شراء بعد البيع"
+  ],
+  "funnel_en": [
+   "A short video showing the product in real use — not a static catalogue photo",
+   "A click to the product's own page in your store with tracking installed, or a WhatsApp button for products that need a question before buying",
+   "A product page with a clear price, plainly written shipping and returns, and visible electronic payment methods",
+   "Abandoned cart: one polite WhatsApp message within hours, with the customer's consent, containing a completion link",
+   "Confirmation of cash-on-delivery orders before shipping, then a review request and a repurchase offer after the sale"
+  ],
+  "kpi_ar": "تكلفة الطلب المُسلّم فعليًا (وفي السعودية: تكلفة الشراء المكتمل الدفع) — لا عائد إنفاق محسوبًا على طلبات لم تُسلّم.",
+  "kpi_en": "Cost per actually delivered order (in Saudi Arabia: cost per completed paid purchase) — never a return-on-spend calculated on undelivered orders.",
+  "avoid_ar": "لا توزّع ميزانية صغيرة على 20 منتجًا ومنصتين معًا ثم تحكم أن الإعلانات لا تنفع. وتنبيه: لا يوجد بيع داخل TikTok Shop للبائعين في السعودية حتى الآن — البيع يكون إلى متجرك أو واتساب.",
+  "avoid_en": "Do not spread a small budget across 20 products and two platforms at once and then conclude ads do not work. Note: there is no in-app TikTok Shop selling for sellers in Saudi Arabia yet — sales go to your store or WhatsApp.",
+  "services": [
+   "ecommerce-campaigns",
+   "product-photography-remote",
+   "product-launch"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تضمنون عدد مبيعات؟",
+    "a": "لا. نلتزم بالبناء والتتبّع وإعادة الاستهداف والتقارير الصادقة؛ المبيعات تعتمد أيضًا على منتجك وسعره ومتجرك وخدمة الشحن عندك."
+   },
+   {
+    "q": "متجري على سلة/زد/Shopify — هل تعمل الخدمة معه؟",
+    "a": "نعم، الخدمة مصممة للمتاجر القائمة التي تبيع فعليًا على هذه المنصات أو متجر جاهز، ونربط الكتالوج والتغذية بأدوات مجانية."
+   },
+   {
+    "q": "لماذا نبدأ بمنتج واحد؟",
+    "a": "لأن تركيز الميزانية على منتج بطل واحد (الأعلى هامشًا أو الأكثر طلبًا) يجعل الإعلان يتعلم أسرع والقياس أوضح، ثم نوسّع لمنتجات أخرى بنتائج موثقة."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you guarantee a number of sales?",
+    "a": "No. We commit to the build, tracking, retargeting and honest reporting; sales also depend on your product, price, store and shipping service."
+   },
+   {
+    "q": "My store is on Salla/Zid/Shopify — does the service work with it?",
+    "a": "Yes, the service is designed for live stores actually selling on these platforms or a ready store, and we connect the catalogue and feeds with free tools."
+   },
+   {
+    "q": "Why start with one product?",
+    "a": "Because focusing the budget on one hero product (highest margin or most demanded) makes ads learn faster and measurement clearer, then we expand to other products on documented results."
+   }
+  ]
+ },
+ {
+  "slug": "beauty-fashion",
+  "name_ar": "الجمال والأزياء",
+  "name_en": "Beauty & Fashion",
+  "pain_ar": "محتوى جميل لا يبيع وخصومات دائمة تأكل الهامش لأنها وسيلة البيع الوحيدة — وللصالونات: حجوزات فارغة وسط الأسبوع واعتماد كامل على مواسم المناسبات.",
+  "pain_en": "Beautiful content that does not sell and constant discounts eating the margin because they are the only selling tool — and for salons: empty midweek bookings and total dependence on occasion seasons.",
+  "pains_ar": [
+   "متابعون يتفاعلون ولا يشترون، والتعليقات تتحول إلى ساحة أكواد خصم فقط",
+   "صالون ممتلئ في المواسم وفارغ وسط الأسبوع بلا عروض موجهة لهذه الأوقات",
+   "تشكيلة أو عطر جديد يُطلق بلا قائمة انتظار دافئة جاهزة للشراء"
+  ],
+  "pains_en": [
+   "Followers who engage but do not buy, with comments turning into a discount-code arena only",
+   "A salon full in seasons and empty midweek with no offers aimed at those times",
+   "A new collection or fragrance launched with no warm waiting list ready to buy"
+  ],
+  "platforms_ar": "سناب شات وإنستجرام وتيك توك أولًا في السعودية، وواتساب لحجز الصالون وبيع القطع محدودة الكمية وقوائم VIP للإطلاقات.",
+  "platforms_en": "Snapchat, Instagram and TikTok first in Saudi Arabia, and WhatsApp for salon booking, limited-piece sales and VIP launch lists.",
+  "offer_ar": "باقة نمو 2,999 ر.س/شهر: فيديوهات تجربة حقيقية لمنتج/خدمة بطل + ربط نظيف بالمتجر أو حجز واتساب + عروض وسط أسبوع تملأ الكراسي الفارغة، وتصوير منتجات بإرشاد عن بُعد (799 ر.س مرة واحدة) عند الحاجة.",
+  "offer_en": "The Growth package at SAR 2,999/month: real-try-on videos for one hero product/service + a clean link to the store or WhatsApp booking + midweek offers that fill empty chairs, and remote-guided product photography (SAR 799 one-off) when needed.",
+  "package_ar": "باقة نمو — 2,999 ر.س/شهر",
+  "package_en": "Growth package — SAR 2,999/month",
+  "funnel_ar": [
+   "ريل/تيك توك: تجربة على بشرة أو شعر حقيقي أو تفاصيل قماش قريبة — بإضاءة حقيقية لا فلاتر تغيّر اللون",
+   "تفاعل وأسئلة (مقاس؟ ثبات؟ يناسب بشرتي؟) نرد عليها علنًا لأنها محتوى بيعي للمترددين",
+   "نقرة إلى صفحة المنتج في المتجر، أو محادثة واتساب للحجز أو الاستفسار عن مقاس",
+   "محادثة منظمة: تأكيد مقاس/لون وتوفر ورابط دفع، أو خدمة ويوم وموعدان مقترحان للصالون",
+   "بعد الشراء أو الخدمة: طلب صورة/تقييم بإذن صريح ودعوة لقائمة واتساب للإطلاقات، والقائمة الدافئة أولًا عند كل إطلاق قادم"
+  ],
+  "funnel_en": [
+   "A reel/TikTok: a try-on on real skin or hair, or close fabric details — in real lighting, no colour-changing filters",
+   "Engagement and questions (size? longevity? suits my skin?) answered publicly, because they are selling content for the hesitant",
+   "A click to the product page in the store, or a WhatsApp chat for booking or size questions",
+   "An organised chat: size/colour and availability confirmation with a payment link, or service, day and two proposed times for the salon",
+   "After purchase or service: a photo/review request with explicit permission and an invitation to the WhatsApp launch list — and the warm list first at every next launch"
+  ],
+  "kpi_ar": "للمتجر: تكلفة الطلب المُسلّم، وحجوزات/طلبات بلا كود خصم. وللصالون: عدد الحجوزات المؤكدة ونسبة حضورها، خاصة في أوقات وسط الأسبوع المستهدفة. لا نقيس بنمو المتابعين وحده.",
+  "kpi_en": "For a store: cost per delivered order, and bookings/orders without a discount code. For a salon: confirmed bookings and their attendance rate, especially in targeted midweek times. We never measure by follower growth alone.",
+  "avoid_ar": "لا تجعل الخصم رسالتك الوحيدة فتدرّب عملاءك على ألا يشتروا إلا به. وتنبيه سعودي: التعاونات الإعلانية المدفوعة مع صانعات المحتوى تحتاج التحقق من ترخيص «موثوق» قبل التعاقد.",
+  "avoid_en": "Do not make discounting your only message and train customers to buy only with it. Saudi note: paid collaborations with content creators require checking the “Mawthooq” licence before contracting.",
+  "services": [
+   "social-media",
+   "product-photography-remote",
+   "tiktok-snapchat-ads"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تشترون متابعين أو تستخدمون حسابات وهمية للنمو؟",
+    "a": "لا أبدًا. النمو عندنا بالمحتوى الحقيقي والإعلانات المشروعة وقوائم واتساب بموافقة أصحابها فقط."
+   },
+   {
+    "q": "أنا صالون — ما أول خطوة عملية؟",
+    "a": "خدمة بطل واحدة نركز عليها، وتقويم محتوى أسبوعي، وحملة حجوزات واتساب بعروض وسط أسبوع — ونقيس الحجوزات المؤكدة وحضورها."
+   },
+   {
+    "q": "هل تضمنون مبيعات للتشكيلة الجديدة؟",
+    "a": "لا. نلتزم بخطة الإطلاق والمحتوى والربط بالمتجر والتقارير؛ المبيعات تعتمد أيضًا على المنتج والسعر والمخزون."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you buy followers or use fake accounts for growth?",
+    "a": "Never. Our growth is real content, legitimate ads and WhatsApp lists with their owners' consent only."
+   },
+   {
+    "q": "I run a salon — what is the first practical step?",
+    "a": "One hero service to focus on, a weekly content calendar, and a WhatsApp booking campaign with midweek offers — measured by confirmed bookings and their attendance."
+   },
+   {
+    "q": "Do you guarantee sales for a new collection?",
+    "a": "No. We commit to the launch plan, content, store linking and reporting; sales also depend on the product, price and stock."
+   }
+  ]
+ },
+ {
+  "slug": "real-estate",
+  "name_ar": "التسويق العقاري",
+  "name_en": "Real Estate Marketing",
+  "pain_ar": "إعلانات كثيرة ورسائل أكثر، ومعاينات قليلة — لأن الرسالة تصل لفضوليين لا لمشترين مؤهلين بميزانية وموقع وتوقيت واضحين.",
+  "pain_en": "Many ads and even more messages, but few viewings — because the message reaches the curious, not qualified buyers with a clear budget, location and timing.",
+  "pains_ar": [
+   "رسائل كثيرة من فضوليين ومهتمون يختفون بعد أول رد",
+   "إعلانات تصرف بلا أثر واضح في حجوزات المعاينات",
+   "إرسال كل الإعلانات إلى صفحة عامة فلا توجد خطوة واحدة واضحة للحجز"
+  ],
+  "pains_en": [
+   "Many messages from the merely curious, and interested people who vanish after the first reply",
+   "Ads spending with no clear effect on viewing bookings",
+   "All ads sent to a general page, so there is no single clear booking step"
+  ],
+  "platforms_ar": "Meta وGoogle للوصول لمن يبحث بنية شراء فعلية، وإنستجرام وسناب شات وتيك توك للجولات المرئية، وواتساب مكان التأهيل والحجز.",
+  "platforms_en": "Meta and Google to reach people searching with real buying intent, Instagram, Snapchat and TikTok for visual tours, and WhatsApp as the place of qualification and booking.",
+  "offer_ar": "باقة تسويق عقاري متخصص 2,999 ر.س/شهر: إعلانات عملاء محتملين على Meta وGoogle + صفحة مشروع بهدف حجز معاينة واحدة + مسار واتساب بتأهيل من 4 أسئلة قبل الحجز.",
+  "offer_en": "The specialised Real Estate Marketing Package at SAR 2,999/month: lead ads on Meta and Google + a project page aimed at one viewing booking + a WhatsApp path with 4-question qualification before booking.",
+  "package_ar": "باقة تسويق عقاري متخصص — 2,999 ر.س/شهر",
+  "package_en": "Real Estate Marketing Package — SAR 2,999/month",
+  "funnel_ar": [
+   "إعلان عميل محتمل بصورة أو فيديو جولة لوحدة حقيقية واحدة محددة",
+   "صفحة مشروع بهدف واحد فقط: حجز معاينة — سعر أو بداية سعر وموقع ومساحة وصور حقيقية",
+   "واتساب: تأهيل بأربعة أسئلة (الميزانية، التوقيت، نقدًا أم تمويل، المنطقة المطلوبة)",
+   "حجز معاينة بعرض موعدين محددين وتذكير قبلها",
+   "تقرير شهري بالعملاء المؤهلين والمعاينات المحجوزة وتكلفتها"
+  ],
+  "funnel_en": [
+   "A lead ad with a photo or tour video of one specific real unit",
+   "A project page with one goal only: booking a viewing — price or starting price, location, area and real photos",
+   "WhatsApp: qualification with four questions (budget, timing, cash or financing, desired area)",
+   "Viewing booking with two specific time options and a reminder before it",
+   "A monthly report of qualified leads, booked viewings and their cost"
+  ],
+  "kpi_ar": "معاينة محجوزة وحضر صاحبها فعليًا (وعددها وتكلفتها) — لا تكلفة الرسالة؛ رسالة رخيصة لا تحجز معاينة هي رسالة غالية.",
+  "kpi_en": "A booked viewing that its owner actually attended (its count and cost) — not message cost; a cheap message that books no viewing is an expensive message.",
+  "avoid_ar": "وعد ببيع وحدات أو بعدد معاينات — ممنوع قطعًا عندنا. وانتبه للترخيص: لا ننشر إعلانًا عقاريًا قبل أن نسأل عن وضع ترخيصك ومتطلبات الإعلان العقاري ونلتزم بها.",
+  "avoid_en": "Promising unit sales or a number of viewings — strictly never with us. And mind licensing: we never publish a real-estate ad before asking about your licence status and the real-estate advertising requirements and complying with them.",
+  "services": [
+   "real-estate-marketing",
+   "meta-ads",
+   "google-ads",
+   "websites",
+   "whatsapp-crm-automation"
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تضمنون بيع الوحدات؟",
+    "a": "لا، ولا نعد بعدد معاينات. نلتزم بالحملات والصفحة والتأهيل والتقرير؛ البيع يعتمد على السعر والموقع وفريق مبيعاتك."
+   },
+   {
+    "q": "لماذا التأهيل قبل حجز المعاينة؟",
+    "a": "لأن وقت فريق مبيعاتك أغلى من عدد الرسائل. أربعة أسئلة قصيرة تفصل الجاد (ميزانية وتوقيت واضحان) عن الفضولي، فتصل المعاينات لمن يستحق المتابعة."
+   },
+   {
+    "q": "هل يوجد شرط ترخيص قبل الإعلان عن وحداتي؟",
+    "a": "نعم، الإعلان العقاري له متطلبات ترخيص وتنظيم نسأل عنها ونلتزم بها قبل نشر أي إعلان — أخبرنا بوضع ترخيصك في التدقيق المجاني وسنراجع معك المطلوب."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you guarantee unit sales?",
+    "a": "No, and we do not promise a number of viewings either. We commit to the campaigns, page, qualification and report; selling depends on price, location and your sales team."
+   },
+   {
+    "q": "Why qualify before booking a viewing?",
+    "a": "Because your sales team's time is worth more than message counts. Four short questions separate the serious (clear budget and timing) from the curious, so viewings go to those worth following up."
+   },
+   {
+    "q": "Is there a licensing requirement before advertising my units?",
+    "a": "Yes, real-estate advertising has licensing and regulatory requirements that we ask about and comply with before publishing any ad — tell us your licence status in the free audit and we will review what is needed with you."
+   }
+  ]
+ }
+]

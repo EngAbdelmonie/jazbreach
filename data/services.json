@@ -1,0 +1,1087 @@
+[
+ {
+  "audience_ar": "متاجر، عيادات، مطاعم، وخدمات محلية تريد حضورًا منتظمًا يبني الثقة ويجلب الاستفسارات.",
+  "deliverables_ar": [
+   "خطة محتوى شهرية مكتوبة قبل التنفيذ",
+   "تصميم وكتابة المنشورات ونشرها في مواعيدها",
+   "متابعة التعليقات الأساسية وتنبيهك للرسائل المهمة",
+   "تقرير شهري: ما نُشر وما حققه وما الخطوة التالية"
+  ],
+  "desc_ar": "حضور منتظم ومحترف على منصات التواصل: خطة محتوى شهرية، تصميم وكتابة ونشر، ومتابعة — بمخرجات محددة مكتوبة في العقد، لا وعود فضفاضة.",
+  "faqs_ar": [
+   {
+    "a": "تُحتسب جولتا تعديل لكل منشور ضمن الخدمة، وما زاد عن ذلك يُتفق عليه كتابة قبل تنفيذه.",
+    "q": "كم عدد التعديلات المشمولة؟"
+   },
+   {
+    "a": "لا. نلتزم بعدد المنشورات والمخرجات والتقارير المتفق عليها، والنتائج التجارية تعتمد أيضًا على منتجك وسعره وخدمة عملائك.",
+    "q": "هل تضمنون زيادة المبيعات؟"
+   },
+   {
+    "a": "الدفع مقدمًا كل شهر، ويمكنك الإلغاء بنهاية الشهر المدفوع — وأول شهر عندنا بلا التزام إضافي ضمن العرض الافتتاحي.",
+    "q": "هل يوجد حد أدنى لمدة التعاقد؟"
+   }
+  ],
+  "goals": [
+   "awareness",
+   "sales"
+  ],
+  "name_ar": "إدارة سوشيال ميديا",
+  "name_en": "Social Media Management",
+  "price_ar": "الأساسي 1,499 ر.س/شهر (منصتان، 12 منشورًا) — النمو 2,499 ر.س/شهر (3 منصات، 20 منشورًا + 4 ريلز مونتاج)",
+  "slug": "social-media",
+  "timing": "launch",
+  "desc_en": "A consistent, professional presence on social platforms: a monthly content plan, design, copywriting and publishing, plus follow-up — with specific deliverables written into the agreement, not vague promises.",
+  "audience_en": "Shops, clinics, restaurants and local services that want a regular presence that builds trust and generates enquiries.",
+  "deliverables_en": [
+   "A written monthly content plan before execution",
+   "Design, copywriting and on-schedule publishing of posts",
+   "Monitoring of basic comments and alerts for important messages",
+   "A monthly report: what was published, what it achieved, and the next step"
+  ],
+  "price_en": "Basic SAR 1,499/month (2 platforms, 12 posts) — Growth SAR 2,499/month (3 platforms, 20 posts + 4 edited reels)",
+  "faqs_en": [
+   {
+    "q": "How many revisions are included?",
+    "a": "Two revision rounds per post are included in the service; anything beyond that is agreed in writing before it is done."
+   },
+   {
+    "q": "Do you guarantee increased sales?",
+    "a": "No. We commit to the agreed number of posts, deliverables and reports; commercial results also depend on your product, pricing and customer service."
+   },
+   {
+    "q": "Is there a minimum contract term?",
+    "a": "Payment is monthly in advance and you may cancel at the end of the paid month — and your first month with us carries no further commitment under the launch offer."
+   }
+  ]
+ },
+ {
+  "audience_ar": "متاجر وخدمات لديها عرض جاهز وصفحة أو حساب يستقبل الطلبات.",
+  "deliverables_ar": [
+   "بناء هيكل الحملات والجماهير المستهدفة",
+   "كتابة نصوص الإعلانات واقتراح المواد البصرية",
+   "إعادة استهداف زوار حسابك وموقعك",
+   "تقرير أداء دوري بلغة بسيطة: ما صُرف وما تحقق"
+  ],
+  "desc_ar": "إعلانات فيسبوك وإنستجرام مبنية على اختبار الجمهور والرسالة، مع إعادة استهداف وتقارير واضحة. ميزانية الإعلانات تدفعها أنت للمنصة مباشرة ومنفصلة تمامًا عن رسوم الإدارة.",
+  "faqs_ar": [
+   {
+    "a": "لا، الميزانية منفصلة دائمًا وتدفعها للمنصة مباشرة — رسومنا مقابل الإدارة والبناء والتقارير فقط.",
+    "q": "هل تشمل الرسوم ميزانية الإعلانات؟"
+   },
+   {
+    "a": "رسوم الإدارة 1,500 ر.س/شهر أو 15% من الميزانية أيهما أكبر.",
+    "q": "كيف تُحسب رسوم الإدارة؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "إعلانات Meta (فيسبوك وإنستجرام)",
+  "name_en": "Meta Ads",
+  "price_ar": "1,500 ر.س/شهر أو 15% من ميزانية الإعلانات — أيهما أكبر (الميزانية على العميل)",
+  "slug": "meta-ads",
+  "timing": "launch",
+  "desc_en": "Facebook and Instagram advertising built on audience and message testing, with retargeting and clear reporting. Your ad budget is paid by you directly to the platform and is completely separate from our management fee.",
+  "audience_en": "Shops and services with a ready offer and a page or account that can receive orders.",
+  "deliverables_en": [
+   "Campaign structure and audience targeting setup",
+   "Ad copywriting and creative direction",
+   "Retargeting of your account and website visitors",
+   "A periodic performance report in plain language: what was spent and what it achieved"
+  ],
+  "price_en": "SAR 1,500/month or 15% of the ad budget — whichever is greater (ad budget paid by the client)",
+  "faqs_en": [
+   {
+    "q": "Does the fee include the ad budget?",
+    "a": "No. The budget is always separate and paid by you directly to the platform — our fee covers management, setup and reporting only."
+   },
+   {
+    "q": "How is the management fee calculated?",
+    "a": "The management fee is SAR 1,500/month or 15% of the budget, whichever is greater."
+   }
+  ]
+ },
+ {
+  "audience_ar": "خدمات يبحث عنها العميل وقت الحاجة: صيانة، عيادات، نقل، خدمات منزلية ومهنية.",
+  "deliverables_ar": [
+   "بحث كلمات مفتاحية بنيّة شراء حقيقية",
+   "بناء الحملات وربط التتبّع لقياس الاتصالات والطلبات",
+   "ربط الإعلان بصفحة هبوط مناسبة",
+   "تقرير شهري وتحسين مستمر للكلمات والميزانية"
+  ],
+  "desc_ar": "إعلانات بحث تصل لعميل يبحث عن خدمتك الآن. نبني الحملات ونربط التتبّع حتى تعرف كم اتصالًا أو طلبًا جاء من الإعلان فعلًا.",
+  "faqs_ar": [
+   {
+    "a": "نعم، لأن تكلفة النقرة تختلف حسب مدينتك ومنافسيك — نبدأ بميزانية اختبار ونقرأ النتائج قبل أي توسّع.",
+    "q": "هل أحتاج ميزانية كبيرة للبدء؟"
+   },
+   {
+    "a": "السعر 1,725 ر.س/شهر لإدارة الحملات، وميزانية الإعلانات منفصلة على العميل.",
+    "q": "ما سعر إدارة إعلانات Google؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "إعلانات Google",
+  "name_en": "Google Ads",
+  "price_ar": "1,725 ر.س/شهر (الميزانية على العميل)",
+  "slug": "google-ads",
+  "timing": "launch",
+  "desc_en": "Search ads that reach a customer who is looking for your service right now. We build the campaigns and connect tracking so you know how many calls or requests actually came from the ad.",
+  "audience_en": "Services people search for when they need them: maintenance, clinics, moving, home and professional services.",
+  "deliverables_en": [
+   "Keyword research focused on genuine buying intent",
+   "Campaign build and tracking setup to measure calls and requests",
+   "Linking ads to a suitable landing page",
+   "A monthly report and continuous optimisation of keywords and budget"
+  ],
+  "price_en": "SAR 1,725/month (ad budget paid by the client)",
+  "faqs_en": [
+   {
+    "q": "Do I need a large budget to start?",
+    "a": "No, because click costs vary by city and competitors — we start with a test budget and read the results before any scale-up."
+   },
+   {
+    "q": "What does Google Ads management cost?",
+    "a": "SAR 1,725/month for campaign management; the ad budget is separate and paid by the client."
+   }
+  ]
+ },
+ {
+  "audience_ar": "مواقع خدمات ومتاجر تريد زيارات مستمرة من البحث لا تتوقف بتوقف الإعلانات.",
+  "deliverables_ar": [
+   "تدقيق SEO أولي مكتوب بنقاط إصلاح مرتبة بالأولوية",
+   "تحسين صفحات الموقع والعناوين والأوصاف",
+   "مقالان شهريًا يستهدفان أسئلة عملائك",
+   "تحسين ملف Google وربطه بالموقع"
+  ],
+  "desc_ar": "تحسين ظهور موقعك في نتائج Google خطوة بخطوة: تدقيق مكتوب، إصلاح صفحات، ومحتوى يستهدف ما يبحث عنه عملاؤك. SEO عمل تراكمي يحتاج وقتًا — لذلك حدّه الأدنى 3 أشهر، ولا نعدك بالمركز الأول؛ لا أحد يستطيع ذلك بصدق.",
+  "faqs_ar": [
+   {
+    "a": "عادة تبدأ المؤشرات بالتحرك خلال 3 إلى 6 أشهر حسب المنافسة وحالة الموقع — ونريك التقدم بتقارير دورية.",
+    "q": "متى تظهر نتائج SEO؟"
+   },
+   {
+    "a": "تدقيق 499 ر.س مرة واحدة (يُخصم عند الاشتراك) ثم 1,799 ر.س/شهر بحد أدنى 3 أشهر.",
+    "q": "ما سعر SEO؟"
+   }
+  ],
+  "goals": [
+   "sales",
+   "local"
+  ],
+  "name_ar": "تحسين محركات البحث SEO",
+  "name_en": "SEO",
+  "price_ar": "تدقيق 499 ر.س (يُخصم عند الاشتراك) + 1,799 ر.س/شهر — حد أدنى 3 أشهر",
+  "slug": "seo",
+  "timing": "launch",
+  "desc_en": "Improve your website's visibility in Google results step by step: a written audit, page fixes, and content targeting what your customers search for. SEO is cumulative work that takes time — which is why its minimum term is 3 months, and we do not promise you first place; no one honestly can.",
+  "audience_en": "Service websites and stores that want steady search traffic that does not stop when ads stop.",
+  "deliverables_en": [
+   "An initial written SEO audit with fixes ranked by priority",
+   "Optimisation of website pages, titles and descriptions",
+   "Two articles per month targeting your customers' questions",
+   "Google Business Profile optimisation and linking to your website"
+  ],
+  "price_en": "Audit SAR 499 one-off (deducted when you subscribe) + SAR 1,799/month — minimum 3 months",
+  "faqs_en": [
+   {
+    "q": "When do SEO results appear?",
+    "a": "Indicators usually start moving within 3 to 6 months depending on competition and the state of your website — and we show you progress in periodic reports."
+   },
+   {
+    "q": "What does SEO cost?",
+    "a": "An audit at SAR 499 one-off (deducted when you subscribe), then SAR 1,799/month with a minimum term of 3 months."
+   }
+  ]
+ },
+ {
+  "audience_ar": "من لديه موقع أو متجر ويحتاج محتوى يقنع الزائر ويظهر في البحث.",
+  "deliverables_ar": [
+   "مقالات SEO مبنية على أسئلة عملائك الحقيقية",
+   "نصوص صفحات هبوط مركزة على إجراء واحد",
+   "نصوص إعلانات بزوايا مختلفة للاختبار",
+   "مراجعة بشرية كاملة لكل نص قبل التسليم"
+  ],
+  "desc_ar": "محتوى مكتوب يبيع ويُفهرس: مقالات تجيب أسئلة عملائك، ونصوص صفحات وإعلانات واضحة. كل نص يمر بمراجعة بشرية كاملة قبل أن يصلك.",
+  "faqs_ar": [
+   {
+    "a": "مقال SEO (نحو 1,500 كلمة) 599 ر.س — نص صفحة هبوط 899 ر.س — حزمة 4 مقالات 1,999 ر.س/شهر.",
+    "q": "ما أسعار المحتوى المكتوب؟"
+   }
+  ],
+  "goals": [
+   "content",
+   "sales"
+  ],
+  "name_ar": "كتابة المحتوى",
+  "name_en": "Content Writing",
+  "price_ar": "مقال 599 ر.س — نص صفحة هبوط 899 ر.س — حزمة 4 مقالات 1,999 ر.س/شهر",
+  "slug": "content-writing",
+  "timing": "launch",
+  "desc_en": "Written content that sells and gets indexed: articles answering your customers' questions, and clear landing-page and ad copy. Every text passes a full human review before it reaches you.",
+  "audience_en": "Anyone with a website or store who needs content that convinces visitors and appears in search.",
+  "deliverables_en": [
+   "SEO articles built on your customers' real questions",
+   "Landing-page copy focused on a single action",
+   "Ad copy in different angles for testing",
+   "A full human review of every text before delivery"
+  ],
+  "price_en": "Article SAR 599 — Landing-page copy SAR 899 — Pack of 4 articles SAR 1,999/month",
+  "faqs_en": [
+   {
+    "q": "What are the content writing prices?",
+    "a": "An SEO article (around 1,500 words) SAR 599 — landing-page copy SAR 899 — a pack of 4 articles SAR 1,999/month."
+   }
+  ]
+ },
+ {
+  "audience_ar": "مشروع جديد يبدأ من الصفر، أو نشاط هويته الحالية ضعيفة أو غير موحّدة.",
+  "deliverables_ar": [
+   "مقترحا شعار للاختيار مع جولتي تعديل",
+   "لوحة ألوان وخطوط معتمدة لنشاطك",
+   "دليل استخدام مبسّط للهوية",
+   "قوالب منشورات جاهزة بهويتك"
+  ],
+  "desc_ar": "هوية بصرية موحّدة تجعل نشاطك معروفًا من أول نظرة: شعار وألوان وخطوط ودليل استخدام وقوالب جاهزة — بمقترحين وجولتي تعديل محددة بوضوح من البداية.",
+  "faqs_ar": [
+   {
+    "a": "الأساسية 1,999 ر.س والأعمال 3,999 ر.س — مرة واحدة، و50% مقدمًا عند بدء العمل.",
+    "q": "ما سعر الهوية البصرية؟"
+   }
+  ],
+  "goals": [
+   "awareness"
+  ],
+  "name_ar": "الهوية البصرية",
+  "name_en": "Brand Identity",
+  "price_ar": "الأساسية 1,999 ر.س — الأعمال 3,999 ر.س (مرة واحدة)",
+  "slug": "branding",
+  "timing": "launch",
+  "desc_en": "A unified visual identity that makes your business recognisable at first glance: a logo, colours, fonts, a usage guide and ready-made templates — with two concepts and two clearly defined revision rounds from the start.",
+  "audience_en": "A new project starting from scratch, or a business whose current identity is weak or inconsistent.",
+  "deliverables_en": [
+   "Two logo concepts to choose from, with two revision rounds",
+   "An approved colour palette and fonts for your business",
+   "A simplified identity usage guide",
+   "Ready-made social post templates in your identity"
+  ],
+  "price_en": "Basic SAR 1,999 — Business SAR 3,999 (one-off)",
+  "faqs_en": [
+   {
+    "q": "What does brand identity cost?",
+    "a": "Basic SAR 1,999 and Business SAR 3,999 — one-off, with 50% paid in advance when work starts."
+   }
+  ]
+ },
+ {
+  "audience_ar": "متاجر ومطاعم وأنشطة تنشر فيديو أسبوعيًا وتصوّر منتجاتها بهاتفها.",
+  "deliverables_ar": [
+   "مونتاج احترافي لمواد تصوّرها أنت بهاتفك",
+   "نصوص ظاهرة وترجمة عند الحاجة",
+   "أغلفة وعناوين مناسبة لكل منصة",
+   "تسليم بمواعيد ثابتة متفق عليها"
+  ],
+  "desc_ar": "مونتاج فيديوهات قصيرة من مواد تصوّرها بهاتفك: قصّ وإيقاع ونصوص ظاهرة وأغلفة. لا نقدّم تصويرًا ميدانيًا عند الإطلاق — أنت تصوّر بهاتفك ونحن نحوّل المادة إلى ريلز جاهز للنشر.",
+  "faqs_ar": [
+   {
+    "a": "ريلز واحد 499 ر.س — باقة 8 ريلز 2,999 ر.س/شهر — موشن 30 ثانية 799 ر.س.",
+    "q": "ما أسعار الفيديو القصير؟"
+   },
+   {
+    "a": "لا، خدمتنا مونتاج فقط عند الإطلاق — نرشدك كيف تصوّر بهاتفك مواد صالحة للمونتاج.",
+    "q": "هل تأتون للتصوير في موقعي؟"
+   }
+  ],
+  "goals": [
+   "content",
+   "awareness"
+  ],
+  "name_ar": "الموشن والفيديو القصير (مونتاج)",
+  "name_en": "Short Video Editing",
+  "price_ar": "ريلز 499 ر.س — باقة 8 ريلز 2,999 ر.س/شهر — موشن 30 ثانية 799 ر.س",
+  "slug": "video-editing",
+  "timing": "launch",
+  "desc_en": "Short video editing from footage you shoot on your phone: cutting, pacing, on-screen text and covers. We do not offer on-location filming at launch — you film on your phone and we turn the footage into publish-ready reels.",
+  "audience_en": "Stores, restaurants and businesses that publish video weekly and film their products on their phones.",
+  "deliverables_en": [
+   "Professional editing of footage you shoot on your phone",
+   "On-screen text and subtitles when needed",
+   "Covers and titles suited to each platform",
+   "Delivery on fixed, agreed dates"
+  ],
+  "price_en": "Single reel SAR 499 — Pack of 8 reels SAR 2,999/month — 30-second motion video SAR 799",
+  "faqs_en": [
+   {
+    "q": "What are the short video prices?",
+    "a": "One reel SAR 499 — a pack of 8 reels SAR 2,999/month — a 30-second motion video SAR 799."
+   },
+   {
+    "q": "Do you come and film at my location?",
+    "a": "No. Our service at launch is editing only — we guide you on how to shoot phone footage that is suitable for editing."
+   }
+  ]
+ },
+ {
+  "audience_ar": "من يطلق حملة إعلانية أو نشاط بلا موقع يستقبل عملاءه بشكل محترف.",
+  "deliverables_ar": [
+   "صفحة هبوط سريعة مركزة على طلب واحد",
+   "أو موقع تعريفي حتى 5 صفحات بهويتك",
+   "ربط واتساب ونموذج طلب يعمل فعليًا",
+   "أساسيات SEO: عناوين وأوصاف وبيانات منظمة"
+  ],
+  "desc_ar": "صفحة هبوط أو موقع تعريفي سريع وخفيف على استضافة مجانية، مربوط بواتساب ونموذج طلب. الدومين باسمك وتدفع رسومه السنوية بنفسك لمسجّل الدومين مباشرة.",
+  "faqs_ar": [
+   {
+    "a": "صفحة هبوط 1,499 ر.س — موقع تعريفي (حتى 5 صفحات) 2,999 ر.س — مرة واحدة.",
+    "q": "ما سعر الموقع أو صفحة الهبوط؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "تصميم موقع / صفحة هبوط",
+  "name_en": "Website & Landing Pages",
+  "price_ar": "صفحة هبوط 1,499 ر.س — موقع تعريفي 2,999 ر.س (مرة واحدة)",
+  "slug": "websites",
+  "timing": "launch",
+  "desc_en": "A fast, lightweight landing page or brochure website on free hosting, connected to WhatsApp and a working request form. The domain is in your name and you pay its annual fee directly to the domain registrar yourself.",
+  "audience_en": "Anyone launching an ad campaign, or a business with no website to receive its customers professionally.",
+  "deliverables_en": [
+   "A fast landing page focused on a single request",
+   "Or a brochure website of up to 5 pages in your identity",
+   "WhatsApp connection and a genuinely working request form",
+   "SEO basics: titles, descriptions and structured data"
+  ],
+  "price_en": "Landing page SAR 1,499 — Brochure website (up to 5 pages) SAR 2,999 (one-off)",
+  "faqs_en": [
+   {
+    "q": "What does a website or landing page cost?",
+    "a": "A landing page SAR 1,499 — a brochure website (up to 5 pages) SAR 2,999 — one-off."
+   }
+  ]
+ },
+ {
+  "audience_ar": "أنشطة لديها قائمة عملاء حاليين وافقت على استقبال الرسائل.",
+  "deliverables_ar": [
+   "إعداد WhatsApp Business: كتالوج وردود سريعة وقوالب رسائل",
+   "حملة واتساب شهرية لقائمتك ضمن الباقة",
+   "روابط wa.me برسائل جاهزة لكل خدمة",
+   "إرشادات الالتزام بموافقة العملاء لتجنّب الحظر"
+  ],
+  "desc_ar": "نجهّز WhatsApp Business لنشاطك (كتالوج، ردود سريعة، قوالب) ونرسل حملة شهرية لقائمة عملائك الذين وافقوا على الرسائل فقط — الإرسال العشوائي يعرّض الرقم للحظر، لذلك لا نقدّمه أبدًا.",
+  "faqs_ar": [
+   {
+    "a": "إعداد 799 ر.س مرة واحدة، والإدارة 499 ر.س/شهر داخل باقة قائمة فقط — لا تُباع منفردة.",
+    "q": "ما سعر تسويق واتساب؟"
+   }
+  ],
+  "goals": [
+   "sales",
+   "local"
+  ],
+  "name_ar": "تسويق واتساب",
+  "name_en": "WhatsApp Marketing",
+  "price_ar": "إعداد 799 ر.س مرة واحدة + 499 ر.س/شهر داخل باقة فقط",
+  "slug": "whatsapp-marketing",
+  "timing": "launch-addon",
+  "desc_en": "We set up WhatsApp Business for your business (catalogue, quick replies, message templates) and send a monthly campaign only to your customers who agreed to receive messages — bulk unsolicited sending puts your number at risk of a ban, so we never offer it.",
+  "audience_en": "Businesses with an existing customer list that has consented to receive messages.",
+  "deliverables_en": [
+   "WhatsApp Business setup: catalogue, quick replies and message templates",
+   "A monthly WhatsApp campaign to your list, included in the package",
+   "wa.me links with ready messages for each service",
+   "Guidance on customer consent compliance to avoid a ban"
+  ],
+  "price_en": "Setup SAR 799 one-off + SAR 499/month, only within an existing package",
+  "faqs_en": [
+   {
+    "q": "What does WhatsApp marketing cost?",
+    "a": "Setup SAR 799 one-off, and management SAR 499/month within an existing package only — it is not sold separately."
+   }
+  ]
+ },
+ {
+  "audience_ar": "أي نشاط له موقع فعلي: عيادات، مطاعم، صيانة، متاجر وخدمات محلية.",
+  "deliverables_ar": [
+   "إنشاء ملف نشاطك على Google أو تحسينه بالكامل",
+   "نظام عملي لطلب التقييمات من عملائك الحقيقيين (QR وواتساب)",
+   "الرد الشهري على التقييمات بصياغة مهنية",
+   "تقرير ظهور الملف وعدد الإجراءات شهريًا"
+  ],
+  "desc_ar": "ملف نشاطك على خرائط Google هو أول ما يراه العميل القريب منك. ننشئه أو نحسّنه، ونبني لك نظامًا لطلب تقييمات حقيقية من عملائك والرد عليها. لا نشتري تقييمات ولا نخترعها أبدًا — ذلك مخالف لسياسات Google ويضر نشاطك.",
+  "faqs_ar": [
+   {
+    "a": "إعداد 599 ر.س مرة واحدة — إدارة ورد شهري 399 ر.س/شهر (أو ضمن باقة نمو).",
+    "q": "ما سعر إدارة ملف Google؟"
+   }
+  ],
+  "goals": [
+   "local",
+   "sales"
+  ],
+  "name_ar": "سمعة وخرائط Google",
+  "name_en": "Google Profile & Reviews",
+  "price_ar": "إعداد 599 ر.س مرة واحدة — إدارة 399 ر.س/شهر",
+  "slug": "google-profile",
+  "timing": "launch",
+  "desc_en": "Your Google Maps business profile is the first thing a nearby customer sees. We create or fully optimise it, and build you a system for requesting genuine reviews from your customers and replying to them. We never buy or fabricate reviews — that violates Google's policies and harms your business.",
+  "audience_en": "Any business with a physical location: clinics, restaurants, maintenance, stores and local services.",
+  "deliverables_en": [
+   "Creating your Google Business Profile or fully optimising it",
+   "A practical system for requesting reviews from your real customers (QR and WhatsApp)",
+   "Monthly replies to reviews in professional wording",
+   "A monthly report on profile visibility and actions taken"
+  ],
+  "price_en": "Setup SAR 599 one-off — Management and monthly replies SAR 399/month",
+  "faqs_en": [
+   {
+    "q": "What does Google profile management cost?",
+    "a": "Setup SAR 599 one-off — management and monthly replies SAR 399/month (or within the Growth package)."
+   }
+  ]
+ },
+ {
+  "audience_ar": "صاحب نشاط يريد خطة واضحة قبل أن يصرف على التنفيذ.",
+  "deliverables_ar": [
+   "جلسة 60–90 دقيقة لفهم نشاطك وسوقك",
+   "خطة تسويق مكتوبة لـ90 يومًا بأولويات مرتبة",
+   "توصية باقات وقنوات تناسب ميزانيتك",
+   "جلسة اكتشافية مجانية 30 دقيقة للجادين قبل التعاقد"
+  ],
+  "desc_ar": "قبل أن تصرف على أي قناة: جلسة معمّقة وخطة مكتوبة لـ90 يومًا تقول لك أين تصرف ولماذا وبأي ترتيب. يمكنك تنفيذها معنا أو بنفسك.",
+  "faqs_ar": [
+   {
+    "a": "999 ر.س مرة واحدة تشمل الجلسة والخطة المكتوبة. والجلسة الاكتشافية الأولى 30 دقيقة مجانية للجادين.",
+    "q": "ما سعر الاستشارة؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "استشارة واستراتيجية تسويق",
+  "name_en": "Marketing Consulting",
+  "price_ar": "999 ر.س مرة واحدة — جلسة اكتشافية 30 دقيقة مجانية للجادين",
+  "slug": "consulting",
+  "timing": "launch",
+  "desc_en": "Before you spend on any channel: an in-depth session and a written 90-day plan that tells you where to spend, why, and in what order. You can execute it with us or on your own.",
+  "audience_en": "A business owner who wants a clear plan before spending on execution.",
+  "deliverables_en": [
+   "A 60–90 minute session to understand your business and market",
+   "A written 90-day marketing plan with ranked priorities",
+   "Package and channel recommendations that fit your budget",
+   "A free 30-minute discovery session for serious enquiries before contracting"
+  ],
+  "price_en": "SAR 999 one-off — a free 30-minute discovery session for serious enquiries",
+  "faqs_en": [
+   {
+    "q": "What does the consultation cost?",
+    "a": "SAR 999 one-off, including the session and the written plan. The first 30-minute discovery session is free for serious enquiries."
+   }
+  ]
+ },
+ {
+  "audience_ar": "منتجات استهلاكية وأزياء وعطور ومطاعم جمهورها على تيك توك وسناب شات.",
+  "deliverables_ar": [
+   "بناء الحملات واختبار المواد القصيرة",
+   "متابعة الأداء وتعديل الاستهداف",
+   "تقرير دوري واضح"
+  ],
+  "desc_ar": "إعلانات تيك توك وسناب شات لمنتجات تناسب جمهور المنصتين. تُقدَّم بعد استقرار قنوات Meta وGoogle، أو إضافة لباقة قائمة — لأنها تحتاج فيديو مستمرًا من نشاطك.",
+  "faqs_ar": [
+   {
+    "a": "1,500 ر.س/منصة شهريًا، أو 999 ر.س إضافة لباقة قائمة. الميزانية على العميل.",
+    "q": "ما سعر إعلانات تيك توك وسناب شات؟"
+   }
+  ],
+  "goals": [
+   "sales",
+   "awareness"
+  ],
+  "name_ar": "إعلانات TikTok وSnapchat",
+  "name_en": "TikTok & Snapchat Ads",
+  "price_ar": "1,500 ر.س/منصة شهريًا — أو +999 ر.س إضافة لباقة قائمة",
+  "slug": "tiktok-snapchat-ads",
+  "timing": "later",
+  "desc_en": "TikTok and Snapchat advertising for products that suit both platforms' audiences. Offered after the Meta and Google channels are stable, or as an add-on to an existing package — because it needs a continuous flow of video from your business.",
+  "audience_en": "Consumer products, fashion, fragrances and restaurants whose audiences are on TikTok and Snapchat.",
+  "deliverables_en": [
+   "Campaign build and short creative testing",
+   "Performance monitoring and targeting adjustments",
+   "A clear periodic report"
+  ],
+  "price_en": "SAR 1,500/platform per month — or +SAR 999 as an add-on to an existing package",
+  "faqs_en": [
+   {
+    "q": "What do TikTok and Snapchat ads cost?",
+    "a": "SAR 1,500 per platform per month, or SAR 999 as an add-on to an existing package. The budget is paid by the client."
+   }
+  ]
+ },
+ {
+  "audience_ar": "جهات خدمية وفعاليات جمهورها نشط على منصة X.",
+  "deliverables_ar": [
+   "بناء الحملة والاستهداف",
+   "نصوص إعلانات مناسبة للمنصة",
+   "تقرير أداء"
+  ],
+  "desc_ar": "إعلانات منصة X تُقدَّم عند الطلب فقط وبعرض سعر مكتوب، لأن عائدها ضعيف لأغلب الأنشطة الصغيرة — سنقول لك بصراحة إن كانت لا تناسب نشاطك.",
+  "faqs_ar": [
+   {
+    "a": "بعرض سعر مكتوب، وبحد أدنى 1,500 ر.س/شهر لإدارة الحملة.",
+    "q": "ما سعر إعلانات X؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "إعلانات X",
+  "name_en": "X Ads",
+  "price_ar": "عرض سعر مكتوب — حد أدنى 1,500 ر.س/شهر",
+  "slug": "x-ads",
+  "timing": "on-demand",
+  "desc_en": "X platform advertising is offered on request only and with a written quote, because its return is weak for most small businesses — we will tell you honestly if it does not suit your business.",
+  "audience_en": "Service organisations and events whose audiences are active on X.",
+  "deliverables_en": [
+   "Campaign build and targeting",
+   "Ad copy suited to the platform",
+   "A performance report"
+  ],
+  "price_en": "Written quote — minimum SAR 1,500/month for campaign management",
+  "faqs_en": [
+   {
+    "q": "What do X ads cost?",
+    "a": "By written quote, with a minimum of SAR 1,500/month for campaign management."
+   }
+  ]
+ },
+ {
+  "audience_ar": "متاجر لديها قائمة بريدية من عملاء وافقوا على الرسائل.",
+  "deliverables_ar": [
+   "إعداد أداة بريد مجانية وربطها بمتجرك",
+   "سلسلة ترحيب مكتوبة من 3 رسائل",
+   "حملة شهرية ضمن الباقات العليا"
+  ],
+  "desc_ar": "بريد إلكتروني منظم: إعداد الأداة وسلسلة ترحيب وحملات لقائمتك الحالية. يُقدَّم عند الطلب لأن أغلب الأنشطة الصغيرة لا تملك قائمة بريدية بعد.",
+  "faqs_ar": [
+   {
+    "a": "إعداد + سلسلة ترحيب 1,499 ر.س مرة واحدة، والحملة الشهرية ضمن باقة النمو فأعلى.",
+    "q": "ما سعر التسويق بالبريد؟"
+   }
+  ],
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "التسويق بالبريد الإلكتروني",
+  "name_en": "Email Marketing",
+  "price_ar": "إعداد + سلسلة ترحيب 1,499 ر.س مرة واحدة",
+  "slug": "email-marketing",
+  "timing": "on-demand",
+  "desc_en": "Organised email marketing: tool setup, a welcome sequence and campaigns to your existing list. Offered on request because most small businesses do not yet have an email list.",
+  "audience_en": "Stores with an email list of customers who consented to receive messages.",
+  "deliverables_en": [
+   "Setting up a free email tool and connecting it to your store",
+   "A written 3-message welcome sequence",
+   "A monthly campaign within higher packages"
+  ],
+  "price_en": "Setup + welcome sequence SAR 1,499 one-off",
+  "faqs_en": [
+   {
+    "q": "What does email marketing cost?",
+    "a": "Setup plus a welcome sequence SAR 1,499 one-off, and the monthly campaign is included in the Growth package and above."
+   }
+  ]
+ },
+ {
+  "slug": "linkedin-ads",
+  "timing": "on-demand",
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "إعلانات LinkedIn",
+  "name_en": "LinkedIn Ads",
+  "desc_ar": "حملات B2B على LinkedIn تصل لصنّاع القرار باستهداف وظيفي وشركات: رسائل ونماذج عملاء محتملين وتقارير أداء. ننبّهك بصراحة أن نقرة LinkedIn أغلى عادة من باقي المنصات، لذلك لا نرشّحها إلا لخدمات B2B عالية القيمة. ميزانية الإعلانات تدفعها للمنصة مباشرة ومنفصلة عن رسوم الإدارة.",
+  "desc_en": "LinkedIn B2B campaigns that reach decision-makers with job and company targeting: sponsored messages, lead forms and performance reports. We tell you honestly that a LinkedIn click is usually more expensive than other platforms, so we only recommend it for high-value B2B services. Your ad budget is paid by you directly to the platform, separate from our management fee.",
+  "audience_ar": "شركات خدمات B2B، مطوّرون عقاريون، تعليم وتدريب مهني، وعيادات كبيرة تبيع لجهات لا لأفراد.",
+  "audience_en": "B2B service companies, real-estate developers, professional education and training, and large clinics selling to organisations rather than individuals.",
+  "deliverables_ar": [
+   "بناء هيكل الحملات والاستهداف الوظيفي والشركات",
+   "كتابة نصوص الإعلانات ونماذج جمع العملاء المحتملين",
+   "ربط التتبّع وقياس تكلفة العميل المحتمل المؤهل",
+   "تقرير أداء دوري بلغة بسيطة"
+  ],
+  "deliverables_en": [
+   "Campaign structure and job/company targeting setup",
+   "Ad copywriting and lead-generation forms",
+   "Tracking setup and qualified lead cost measurement",
+   "A periodic performance report in plain language"
+  ],
+  "price_ar": "1,725 ر.س/شهر (الميزانية على العميل)",
+  "price_en": "SAR 1,725/month (ad budget paid by the client)",
+  "faqs_ar": [
+   {
+    "q": "لماذا رسومها مثل إعلانات Google؟",
+    "a": "لأنها إدارة منصة إعلانية واحدة بنفس هيكل العمل: بناء واستهداف وتتبّع وتقرير — فسعّرناها بنفس سعر إدارة Google المعتمد عندنا."
+   },
+   {
+    "q": "هل تناسب نشاطي الصغير؟",
+    "a": "غالبًا لا إن كنت تبيع للمستهلك مباشرة؛ سنقول لك ذلك بصراحة قبل أن تصرف ريالًا واحدًا."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why is its fee the same as Google Ads?",
+    "a": "Because it is one ad platform with the same work structure — build, targeting, tracking and reporting — so we priced it at our approved Google Ads management rate."
+   },
+   {
+    "q": "Does it suit my small business?",
+    "a": "Usually not if you sell directly to consumers; we will tell you that honestly before you spend anything."
+   }
+  ]
+ },
+ {
+  "slug": "linkedin-page",
+  "timing": "later",
+  "goals": [
+   "awareness"
+  ],
+  "name_ar": "إدارة صفحة شركة LinkedIn (عضوي)",
+  "name_en": "LinkedIn Company Page Management",
+  "desc_ar": "حضور مهني منتظم لشركتك على LinkedIn: منشورات بصوت خبير يبني الثقة عند الشركاء والعملاء من الشركات، وتحديث لصفحة الشركة، وتقرير بسيط. تُباع منفردة أو إضافة أرخص لباقة سوشيال قائمة.",
+  "desc_en": "A regular professional presence for your company on LinkedIn: expert-voiced posts that build trust with partners and business clients, company page updates, and a simple report. Sold standalone or as a cheaper add-on to an existing social package.",
+  "audience_ar": "خدمات مهنية وشركات B2B وتعليم مهني يريد حضورًا يليق بعملائه من الشركات.",
+  "audience_en": "Professional services, B2B companies and professional education that need a presence worthy of their business clients.",
+  "deliverables_ar": [
+   "منشوران إلى 4 منشورات مهنية شهريًا مكتوبة ومصممة",
+   "تحديث بيانات صفحة الشركة وصورها عند الحاجة",
+   "متابعة التعليقات الأساسية وتنبيهك للمهم",
+   "تقرير شهري بسيط بالمخرجات"
+  ],
+  "deliverables_en": [
+   "Two to four professional posts per month, written and designed",
+   "Company page details and images updated when needed",
+   "Monitoring of basic comments and alerts for important ones",
+   "A simple monthly deliverables report"
+  ],
+  "price_ar": "1,499 ر.س/شهر منفردة — أو +999 ر.س إضافة لباقة قائمة",
+  "price_en": "SAR 1,499/month standalone — or +SAR 999 as an add-on to an existing package",
+  "faqs_ar": [
+   {
+    "q": "ما الفرق بينها وبين إدارة السوشيال العادية؟",
+    "a": "LinkedIn جمهور شركات وصنّاع قرار؛ المحتوى مهني أعمق وحجمه أقل، لذلك لها خدمة مستقلة."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "How is this different from regular social media management?",
+    "a": "LinkedIn's audience is companies and decision-makers; the content is deeper and professional with a smaller volume, so it has its own service."
+   }
+  ]
+ },
+ {
+  "slug": "youtube-ads",
+  "timing": "later",
+  "goals": [
+   "sales",
+   "awareness"
+  ],
+  "name_ar": "إعلانات YouTube",
+  "name_en": "YouTube Ads",
+  "desc_ar": "حملات فيديو وبحث على YouTube داخل Google Ads: بناء واختبار مواد وتتبّع وتقرير. المادة الأساسية منك أو نعيد توظيف ريلز قائمة عندك. ميزانية الإعلانات على العميل دائمًا ومنفصلة عن رسوم الإدارة.",
+  "desc_en": "Video and search campaigns on YouTube inside Google Ads: build, creative testing, tracking and reporting. The core footage comes from you, or we repurpose your existing reels. The ad budget is always paid by the client, separate from our management fee.",
+  "audience_ar": "تعليم وأكاديميات، عقارات، متاجر ومنتجات، وعيادات — كل من يشرح منتجه بالفيديو أفضل مما يكتبه.",
+  "audience_en": "Education and academies, real estate, stores and products, and clinics — anyone whose offer is explained better on video than in text.",
+  "deliverables_ar": [
+   "بناء حملات الفيديو والبحث داخل Google Ads",
+   "اختبار زوايا مواد مختلفة وقياس المشاهدة المؤهلة",
+   "ربط التتبّع لقياس الاتصالات والطلبات",
+   "تقرير أداء دوري وتحسين مستمر"
+  ],
+  "deliverables_en": [
+   "Building video and search campaigns inside Google Ads",
+   "Testing different creative angles and measuring qualified views",
+   "Tracking setup to measure calls and requests",
+   "A periodic performance report and continuous optimisation"
+  ],
+  "price_ar": "1,500 ر.س/شهر أو 15% من الميزانية — أيهما أكبر (الميزانية على العميل)",
+  "price_en": "SAR 1,500/month or 15% of the budget — whichever is greater (ad budget paid by the client)",
+  "faqs_ar": [
+   {
+    "q": "هل تصنعون الفيديو الإعلاني نفسه؟",
+    "a": "نحرّر ونركّب من مواد تصوّرها بهاتفك أو من ريلز قائمة؛ التصوير الميداني غير مشمول."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you produce the ad video itself?",
+    "a": "We edit and assemble from footage you shoot on your phone or from existing reels; on-location filming is not included."
+   }
+  ]
+ },
+ {
+  "slug": "youtube-shorts",
+  "timing": "later",
+  "goals": [
+   "content",
+   "awareness"
+  ],
+  "name_ar": "إدارة YouTube Shorts (إعادة تدوير)",
+  "name_en": "YouTube Shorts Management (Repurposing)",
+  "desc_ar": "نحوّل ريلز وموادك القائمة إلى YouTube Shorts بعناوين وأوصاف بحثية ونشر مجدول — حضور على ثاني أكبر محرك بحث عند عملائك بلا أي تصوير جديد.",
+  "desc_en": "We turn your existing reels and footage into YouTube Shorts with search-friendly titles and descriptions and scheduled publishing — a presence on your customers' second-largest search engine with no new filming at all.",
+  "audience_ar": "متاجر ومطاعم وعيادات وأنشطة تنشر ريلز أصلًا وتريد قناة إضافية بلا جهد تصوير جديد.",
+  "audience_en": "Stores, restaurants, clinics and businesses that already publish reels and want an extra channel with no new filming effort.",
+  "deliverables_ar": [
+   "تحويل 4 مواد قائمة شهريًا إلى Shorts",
+   "عناوين وأوصاف مكتوبة بلغة بحث عملائك",
+   "نشر مجدول ومتابعة التعليقات الأساسية",
+   "تقرير شهري بالمشاهدات والمشتركين الجدد"
+  ],
+  "deliverables_en": [
+   "Repurposing 4 existing pieces per month into Shorts",
+   "Titles and descriptions written in your customers' search language",
+   "Scheduled publishing and basic comment monitoring",
+   "A monthly report on views and new subscribers"
+  ],
+  "price_ar": "1,499 ر.س/شهر",
+  "price_en": "SAR 1,499/month",
+  "faqs_ar": [
+   {
+    "q": "لماذا سعرها نصف باقة الريلز؟",
+    "a": "لأن العمل إعادة تدوير لمادة موجودة أصلًا، لا مونتاجًا من الصفر — فسعّرناها بنصف باقة 8 ريلز."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why is it half the price of the reels package?",
+    "a": "Because the work is repurposing existing footage, not editing from scratch — so we priced it at half of the 8-reel package."
+   }
+  ]
+ },
+ {
+  "slug": "ecommerce-campaigns",
+  "timing": "later",
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "إدارة حملات متجر إلكتروني (مبيعات منتجات)",
+  "name_en": "E-commerce Campaign Management (Product Sales)",
+  "desc_ar": "إدارة Meta وGoogle معًا لهدف واحد: مبيعات منتجك. كتالوج وتغذية منتجات بأدوات مجانية، إعادة استهداف زوار السلة المتروكة، وتقارير مبيعات لا تقارير وصول. ميزانية الإعلانات على العميل ومنفصلة دائمًا.",
+  "desc_en": "Meta and Google managed together for one goal: your product sales. Catalogue and product feeds with free tools, retargeting of abandoned-cart visitors, and sales reports — not reach reports. The ad budget is always the client's and always separate.",
+  "audience_ar": "متاجر قائمة على سلة أو زد أو Shopify أو متجر جاهز يبيع فعليًا ويريد رفع مبيعاته بإعلانات مُدارة.",
+  "audience_en": "Live stores on Salla, Zid, Shopify or a ready store that is actually selling and wants managed ads to grow sales.",
+  "deliverables_ar": [
+   "ربط كتالوج المنتجات وتغذية Google بأدوات مجانية",
+   "حملات مبيعات على Meta وGoogle بهدف شراء لا زيارات",
+   "إعادة استهداف السلة المتروكة وزوار المنتجات",
+   "تقرير مبيعات شهري: ما صُرف وما تحقق من طلبات"
+  ],
+  "deliverables_en": [
+   "Connecting the product catalogue and Google feed with free tools",
+   "Sales campaigns on Meta and Google optimised for purchases, not visits",
+   "Retargeting of abandoned carts and product viewers",
+   "A monthly sales report: what was spent and what orders it produced"
+  ],
+  "price_ar": "2,499 ر.س/شهر (الميزانية على العميل)",
+  "price_en": "SAR 2,499/month (ad budget paid by the client)",
+  "faqs_ar": [
+   {
+    "q": "لماذا أرخص من إدارة المنصتين منفصلتين؟",
+    "a": "لأنها إدارة موحّدة بهدف واحد وتقرير واحد؛ جمعناها بخصم تجميع معلن يقارب 22% من مجموع المنصتين."
+   },
+   {
+    "q": "هل تضمنون عدد مبيعات؟",
+    "a": "لا. نلتزم بالبناء والتتبّع والتقارير الصادقة؛ المبيعات تعتمد أيضًا على منتجك وسعره ومتجرك."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why is it cheaper than managing both platforms separately?",
+    "a": "Because it is one unified management with one goal and one report; we bundled it at a declared discount of about 22% off the two platforms combined."
+   },
+   {
+    "q": "Do you guarantee a number of sales?",
+    "a": "No. We commit to the build, tracking and honest reporting; sales also depend on your product, price and store."
+   }
+  ]
+ },
+ {
+  "slug": "real-estate-marketing",
+  "timing": "later",
+  "goals": [
+   "sales",
+   "local"
+  ],
+  "name_ar": "باقة تسويق عقاري متخصص",
+  "name_en": "Real Estate Marketing Package",
+  "desc_ar": "تسويق عقاري مبني على مخرجات قابلة للقياس لا وعود بيع وحدات: إعلانات عملاء محتملين على Meta وGoogle، صفحة مشروع، ومسار واتساب لحجز المعاينات، وتقرير عملاء محتملين مؤهلين بأربعة أسئلة تأهيل قبل أي متابعة.",
+  "desc_en": "Real-estate marketing built on measurable deliverables, not promises of unit sales: lead ads on Meta and Google, a project page, a WhatsApp path for booking viewings, and a report of leads qualified with four screening questions before any follow-up.",
+  "audience_ar": "وسطاء ومطوّرون صغار يبيعون أو يؤجّرون وحدات ويحتاجون معاينات محجوزة لا مجرد رسائل.",
+  "audience_en": "Small brokers and developers selling or renting units who need booked viewings, not just messages.",
+  "deliverables_ar": [
+   "حملات عملاء محتملين على Meta وGoogle",
+   "صفحة مشروع/وحدة بهدف حجز معاينة واحدة",
+   "مسار واتساب بتأهيل من 4 أسئلة قبل الحجز",
+   "تقرير شهري بالعملاء المؤهلين والمعاينات المحجوزة"
+  ],
+  "deliverables_en": [
+   "Lead campaigns on Meta and Google",
+   "A project/unit page focused on one viewing booking",
+   "A WhatsApp path with 4-question qualification before booking",
+   "A monthly report of qualified leads and booked viewings"
+  ],
+  "price_ar": "2,999 ر.س/شهر (الميزانية على العميل)",
+  "price_en": "SAR 2,999/month (ad budget paid by the client)",
+  "faqs_ar": [
+   {
+    "q": "هل تضمنون بيع الوحدات؟",
+    "a": "لا، ولا نعد بعدد معاينات. نلتزم بالحملات والصفحة والتأهيل والتقرير؛ البيع يعتمد على السعر والموقع وفريق مبيعاتك."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you guarantee unit sales?",
+    "a": "No, and we do not promise a number of viewings either. We commit to the campaigns, page, qualification and report; selling depends on price, location and your sales team."
+   }
+  ]
+ },
+ {
+  "slug": "product-launch",
+  "timing": "on-demand",
+  "goals": [
+   "sales",
+   "awareness"
+  ],
+  "name_ar": "باقة إطلاق منتج / خدمة (30 يومًا)",
+  "name_en": "Product / Service Launch Package (30 Days)",
+  "desc_ar": "إطلاق منظم في 30 يومًا: خطة إطلاق مكتوبة، إدارة منصة إعلانية واحدة لشهر الإطلاق، ريلز إطلاق، وصفحة أو قسم هبوط لعرضك الجديد. ميزانية الإعلانات على العميل.",
+  "desc_en": "A structured 30-day launch: a written launch plan, management of one ad platform for the launch month, one launch reel, and a landing page or section for your new offer. The ad budget is paid by the client.",
+  "audience_ar": "متجر يطلق منتجًا جديدًا، مطعم يفتح فرعًا أو قائمة جديدة، أكاديمية تطلق دورة، أو أي خدمة جديدة تحتاج بداية قوية منظمة.",
+  "audience_en": "A store launching a new product, a restaurant opening a branch or new menu, an academy launching a course, or any new service that needs a strong, organised start.",
+  "deliverables_ar": [
+   "خطة إطلاق مكتوبة بأيام ومهام محددة",
+   "إدارة منصة إعلانية واحدة طوال شهر الإطلاق",
+   "ريلز إطلاق واحد مونتاج من موادك",
+   "صفحة أو قسم هبوط للعرض الجديد"
+  ],
+  "deliverables_en": [
+   "A written launch plan with dated tasks",
+   "Management of one ad platform for the launch month",
+   "One launch reel edited from your footage",
+   "A landing page or section for the new offer"
+  ],
+  "price_ar": "2,999 ر.س مرة واحدة (الميزانية على العميل)",
+  "price_en": "SAR 2,999 one-off (ad budget paid by the client)",
+  "faqs_ar": [
+   {
+    "q": "لماذا سعرها قريب من باقة نمو الشهرية؟",
+    "a": "لأنها مجموع مكونات معتمدة عندنا: استشارة وخطة 999 + إدارة إعلان 1,500 + ريلز 499 — جمعناها في باقة إطلاق واحدة."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why is it close to the monthly Growth package?",
+    "a": "Because it is a bundle of our approved components: consultation and plan 999 + ad management 1,500 + one reel 499 — combined into a single launch package."
+   }
+  ]
+ },
+ {
+  "slug": "reputation-plus",
+  "timing": "later",
+  "goals": [
+   "local",
+   "sales"
+  ],
+  "name_ar": "إدارة سمعة موسّعة (متعددة المنصات)",
+  "name_en": "Extended Reputation Management (Multi-Platform)",
+  "desc_ar": "كل ما في إدارة ملف Google، مضافًا إليه متابعة تقييمات منصات نشاطك الأخرى المتاحة مجانًا، ورد مهني منظم، وخطة رد مكتوبة على التقييمات السلبية، وتقرير سمعة شهري. لا نحذف تقييمات ولا نشتريها ولا نخترعها أبدًا.",
+  "desc_en": "Everything in Google Profile management, plus monitoring of reviews on your business's other freely available platforms, organised professional replies, a written plan for responding to negative reviews, and a monthly reputation report. We never delete, buy or fabricate reviews.",
+  "audience_ar": "عيادات ومطاعم وخدمات محلية وصالونات تعتمد على التقييمات في أكثر من منصة.",
+  "audience_en": "Clinics, restaurants, local services and salons whose customers rely on reviews across more than one platform.",
+  "deliverables_ar": [
+   "كل مخرجات إدارة ملف Google والرد الشهري",
+   "متابعة تقييمات منصات نشاطك الأخرى المتاحة مجانًا",
+   "خطة رد مكتوبة على التقييمات السلبية والشكاوى العلنية",
+   "تقرير سمعة شهري موحّد"
+  ],
+  "deliverables_en": [
+   "All Google Profile management deliverables and monthly replies",
+   "Monitoring reviews on your other freely available platforms",
+   "A written response plan for negative reviews and public complaints",
+   "A unified monthly reputation report"
+  ],
+  "price_ar": "799 ر.س/شهر",
+  "price_en": "SAR 799/month",
+  "faqs_ar": [
+   {
+    "q": "هل تستطيعون حذف تقييم سلبي ظالم؟",
+    "a": "لا نعد بحذف أي تقييم؛ نرد عليه باحتراف ونرشدك لقنوات الإبلاغ الرسمية إن خالف سياسات المنصة فعلًا."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Can you delete an unfair negative review?",
+    "a": "We never promise to delete any review; we reply to it professionally and guide you to the official reporting channels if it genuinely violates platform policy."
+   }
+  ]
+ },
+ {
+  "slug": "whatsapp-crm-automation",
+  "timing": "launch-addon",
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "أتمتة واتساب وCRM (إعداد)",
+  "name_en": "WhatsApp & CRM Automation (Setup)",
+  "desc_ar": "نرتّب مسار بيعك مرة واحدة ترتيبًا يخدمك كل شهر: تصنيفات عملاء، رسائل متابعة جاهزة، ربط روابط wa.me بحملاتك، وCRM مجاني (جدول منظم أو أداة مجانية) بمراحل بيع واضحة. أي رسوم API واتساب رسمية مدفوعة — إن طلبتها — تكون عليك مباشرة وبعرض منفصل.",
+  "desc_en": "We organise your sales path once, in a way that serves you every month: customer labels, ready follow-up messages, wa.me links connected to your campaigns, and a free CRM (a structured sheet or a free tool) with clear sales stages. Any paid official WhatsApp API fees — if you request them — are paid by you directly under a separate quote.",
+  "audience_ar": "أنشطة كثيرة الاستفسارات (عقارات، عيادات، متاجر، تعليم) تضيع عملاءها بين الرسائل بلا متابعة منظمة.",
+  "audience_en": "High-enquiry businesses (real estate, clinics, stores, education) losing customers between messages with no organised follow-up.",
+  "deliverables_ar": [
+   "تصنيفات عملاء ومراحل بيع مكتوبة داخل واتساب Business",
+   "مكتبة رسائل متابعة جاهزة لأهم المواقف",
+   "ربط روابط wa.me لكل حملة ومصدر",
+   "إعداد CRM مجاني وتدريب مختصر على استخدامه"
+  ],
+  "deliverables_en": [
+   "Customer labels and written sales stages inside WhatsApp Business",
+   "A ready follow-up message library for the key situations",
+   "wa.me links for every campaign and source",
+   "Free CRM setup and a short usage walkthrough"
+  ],
+  "price_ar": "1,499 ر.س مرة واحدة",
+  "price_en": "SAR 1,499 one-off",
+  "faqs_ar": [
+   {
+    "q": "هل تشمل إرسال حملات واتساب الشهرية؟",
+    "a": "لا، هذه خدمة إعداد لمرة واحدة؛ الحملة الشهرية موجودة داخل باقات النمو فأعلى ولقوائم وافقت على الرسائل فقط."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Does it include the monthly WhatsApp campaigns?",
+    "a": "No, this is a one-off setup; the monthly campaign is included in the Growth package and above, and only to lists that consented to messages."
+   }
+  ]
+ },
+ {
+  "slug": "team-training",
+  "timing": "on-demand",
+  "goals": [
+   "content"
+  ],
+  "name_ar": "تدريب فريق العميل (نصف يوم عن بُعد)",
+  "name_en": "Client Team Training (Half-Day, Remote)",
+  "desc_ar": "جلسة تدريب عملية عن بُعد لفريقك الصغير على ثلاث مهارات ترفع جودة كل ما يصلنا منك: تصوير الهاتف الصالح للمونتاج، الرد الصحيح على الرسائل والتقييمات، وقراءة تقريرك الشهري. تبقى عندك مواد مكتوبة مختصرة بعد الجلسة.",
+  "desc_en": "A practical remote training session for your small team on three skills that raise the quality of everything you send us: phone filming suitable for editing, correct replies to messages and reviews, and reading your monthly report. Short written materials stay with you after the session.",
+  "audience_ar": "عيادات ومتاجر ومطاعم وخدمات محلية لديها موظف أو اثنان يديران التواصل اليومي.",
+  "audience_en": "Clinics, stores, restaurants and local services with one or two staff handling daily communication.",
+  "deliverables_ar": [
+   "جلسة تدريب عن بُعد حتى نصف يوم لفريقك",
+   "تدريب عملي: تصوير هاتف، ردود رسائل وتقييمات، قراءة التقارير",
+   "مواد مكتوبة مختصرة تبقى عند العميل",
+   "جولة أسئلة وإجابة في نهاية الجلسة"
+  ],
+  "deliverables_en": [
+   "A remote training session of up to half a day for your team",
+   "Practical training: phone filming, message and review replies, report reading",
+   "Short written materials that stay with the client",
+   "A Q&A round at the end of the session"
+  ],
+  "price_ar": "1,999 ر.س مرة واحدة",
+  "price_en": "SAR 1,999 one-off",
+  "faqs_ar": [
+   {
+    "q": "لماذا ضعف سعر الاستشارة؟",
+    "a": "لأنها جلسة أطول لعدة أشخاص مع مواد مكتوبة، لا جلسة فردية واحدة مثل الاستشارة."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Why is it double the consultation price?",
+    "a": "Because it is a longer session for several people with written materials, not a single one-to-one session like the consultation."
+   }
+  ]
+ },
+ {
+  "slug": "product-photography-remote",
+  "timing": "on-demand",
+  "goals": [
+   "content",
+   "sales"
+  ],
+  "name_ar": "تصوير منتجات بإرشاد عن بُعد + تحرير (10 صور)",
+  "name_en": "Remote-Guided Product Photography + Editing (10 Photos)",
+  "desc_ar": "خطة تصوير مكتوبة ومكالمة إرشاد قبل التصوير، أنت تصوّر منتجاتك بهاتفك، ونحن نحرّر 10 صور بهويتك جاهزة لمتجرك وسوشيالك. لا حضور ميداني ولا تصوير من طرفنا — الإرشاد والتحرير هما خدمتنا.",
+  "desc_en": "A written shooting plan and a guidance call before you shoot, you photograph your products on your phone, and we edit 10 photos in your identity, ready for your store and social channels. No on-location presence and no filming by us — guidance and editing are our service.",
+  "audience_ar": "متاجر منتجات وعطور ومطاعم (أطباق) وأنشطة جمال تصوّر بهاتفها وتريد صورًا بمستوى احترافي.",
+  "audience_en": "Product and fragrance stores, restaurants (dishes) and beauty businesses that shoot on their phones and want professional-grade photos.",
+  "deliverables_ar": [
+   "خطة تصوير مكتوبة: زوايا وإضاءة وخلفيات من أدوات بيتية",
+   "مكالمة إرشاد قبل جلسة التصوير",
+   "تحرير 10 صور بهوية نشاطك (ألوان واتساق)",
+   "تسليم بصيغ جاهزة للمتجر والسوشيال"
+  ],
+  "deliverables_en": [
+   "A written shooting plan: angles, lighting and backgrounds from household items",
+   "A guidance call before the shooting session",
+   "Editing of 10 photos in your business identity (colour and consistency)",
+   "Delivery in formats ready for store and social"
+  ],
+  "price_ar": "799 ر.س مرة واحدة",
+  "price_en": "SAR 799 one-off",
+  "faqs_ar": [
+   {
+    "q": "هل تأتون لتصوير منتجاتي؟",
+    "a": "لا، خدمتنا إرشاد عن بُعد وتحرير — أنت تصوّر بهاتفك بخطتنا ونحن نحرّر النتيجة."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Do you come to photograph my products?",
+    "a": "No, our service is remote guidance and editing — you shoot on your phone following our plan and we edit the result."
+   }
+  ]
+ },
+ {
+  "slug": "ad-account-audit",
+  "timing": "launch",
+  "goals": [
+   "sales"
+  ],
+  "name_ar": "تدقيق حساب إعلاني (Meta أو Google)",
+  "name_en": "Ad Account Audit (Meta or Google)",
+  "desc_ar": "تدقيق مكتوب لحسابك الإعلاني القائم: هيكل الحملات، سلامة التتبّع، مواضع الهدر، وأولويات إصلاح مرتبة تقرر بها بنفسك. يُخصم سعره عند اشتراكك في إدارة الإعلانات خلال 30 يومًا.",
+  "desc_en": "A written audit of your existing ad account: campaign structure, tracking health, sources of waste, and ranked fix priorities you can act on yourself. Its price is deducted if you subscribe to ad management within 30 days.",
+  "audience_ar": "كل من يدير إعلانات حاليًا بنفسه أو مع غيرنا ويريد عينًا خبيرة ثانية قبل أن يزيد ميزانيته.",
+  "audience_en": "Anyone currently running ads themselves or with someone else who wants an expert second eye before increasing budget.",
+  "deliverables_ar": [
+   "فحص هيكل الحملات والجماهير/الكلمات",
+   "فحص التتبّع والتحويلات وربطها بالأهداف",
+   "تحديد مواضع الهدر بلا تجميل",
+   "قائمة أولويات إصلاح مرتبة بالأثر"
+  ],
+  "deliverables_en": [
+   "Review of campaign structure and audiences/keywords",
+   "Review of tracking and conversions against goals",
+   "Identifying waste sources without sugar-coating",
+   "A fix-priority list ranked by impact"
+  ],
+  "price_ar": "499 ر.س مرة واحدة (يُخصم عند الاشتراك خلال 30 يومًا)",
+  "price_en": "SAR 499 one-off (deducted when you subscribe within 30 days)",
+  "faqs_ar": [
+   {
+    "q": "هل التدقيق مجاني مثل التدقيق التسويقي؟",
+    "a": "التدقيق التسويقي العام مجاني ومختصر؛ هذا تدقيق حساب إعلاني معمّق بصلاحيات اطلاع على حسابك وتقرير مكتوب مفصّل، لذلك له سعر رمزي يُخصم عند الاشتراك."
+   }
+  ],
+  "faqs_en": [
+   {
+    "q": "Is this free like the marketing audit?",
+    "a": "The general marketing audit is free and brief; this is a deep ad-account audit with view access to your account and a detailed written report, so it carries a small fee that is deducted when you subscribe."
+   }
+  ]
+ }
+]
