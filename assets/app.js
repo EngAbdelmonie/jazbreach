@@ -61,7 +61,7 @@
       window.open('https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(summary(calc())),'_blank');});
     document.getElementById('cToForm').addEventListener('click',function(){
       try{localStorage.setItem('jr_calc_summary',summary(calc()));}catch(e){}
-      location.href=(document.documentElement.lang==='ar'?'/quote/':'/en/quote/')+'?from=calc';});
+      location.href=(document.documentElement.lang==='ar'?'/jazbreach/quote/':'/jazbreach/en/quote/')+'?from=calc';});
   }
   // quote form
   var form=document.getElementById('quoteForm');
@@ -102,13 +102,13 @@
       var msg=lines.join('\n');
       function goWa(){window.open('https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(msg),'_blank');
         try{localStorage.removeItem('jr_quote_draft');}catch(e){}
-        location.href=isAr?'/thanks/':'/en/thanks/';}
+        location.href=isAr?'/jazbreach/thanks/':'/jazbreach/en/thanks/';}
       if(S.web3forms_key){
         var payload={access_key:S.web3forms_key,subject:'JazbReach quote request',name:name,contact:contact,business:biz,
           service:document.getElementById('fService').value,budget:document.getElementById('fBudget').value,
           message:document.getElementById('fMsg').value};
         fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
-          .then(function(r){return r.json();}).then(function(j){if(j&&j.success){location.href=isAr?'/thanks/':'/en/thanks/';}else{goWa();}})
+          .then(function(r){return r.json();}).then(function(j){if(j&&j.success){location.href=isAr?'/jazbreach/thanks/':'/jazbreach/en/thanks/';}else{goWa();}})
           .catch(function(){goWa();});
       } else { goWa(); }
     });
