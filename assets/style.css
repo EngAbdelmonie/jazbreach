@@ -2,7 +2,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--green:#0B3B37;--green2:#0e4a44;--amber:#D97706;--amberT:#F59E0B;--ink:#1d2b2b;--mut:#5a6b6b;--bg:#fdfcfa;--card:#ffffff;--line:#e2eae8;--radius:14px}
 html{scroll-behavior:smooth}
-body{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px}
+body{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px;overflow-x:clip}
 a{color:#0B6B5E;text-decoration:none}
 img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
@@ -13,6 +13,9 @@ header.site .wrap{display:flex;align-items:center;gap:14px;height:60px}
 nav.main{display:flex;gap:4px;margin-inline-start:auto}
 nav.main a{color:#eaf2f0;padding:7px 10px;border-radius:8px;font-size:15px}
 nav.main a:hover{background:var(--green2);color:#fff}
+.mnav{display:none}
+.more-btn{display:none}
+.more-panel{display:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:999px;font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;font-family:inherit}
 .btn-amber{background:var(--amberT);color:#231a00}
 .btn-amber:hover{background:#fbbf24}
@@ -22,7 +25,6 @@ nav.main a:hover{background:var(--green2);color:#fff}
 .btn-ghost:hover{border-color:#fff}
 .btn-outline{background:#fff;color:var(--green);border-color:var(--green)}
 .cta-head{background:var(--amberT);color:#231a00;min-height:42px;padding:6px 16px;font-size:15px}
-.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer;padding:6px}
 .hero{background:radial-gradient(600px 300px at 85% -10%,#f59e0b33,transparent),radial-gradient(700px 380px at 10% 110%,#0e4a44,transparent),var(--green);color:#F5EFE6;padding:52px 0 46px;text-align:center}
 .hero h1{font-size:clamp(27px,6vw,44px);line-height:1.45;color:#fff;max-width:820px;margin:0 auto 12px}
 .hero h1 .hl{color:var(--amberT)}
@@ -87,4 +89,33 @@ article.post p{margin-bottom:12px}
 .pagehead{background:var(--green);color:#F5EFE6;padding:38px 0 30px;text-align:center}
 .pagehead h1{color:#fff;font-size:clamp(24px,5.4vw,36px);line-height:1.5}
 .pagehead p{color:#d8e6e2;max-width:680px;margin:8px auto 0}
-@media(max-width:760px){nav.main{display:none;position:absolute;top:60px;inset-inline:0;background:var(--green);flex-direction:column;padding:10px 16px 16px}nav.main.open{display:flex}.burger{display:block;margin-inline-start:auto}header.site .cta-head{display:none}}
+@media(max-width:760px){
+nav.main{display:none}
+header.site .cta-head{display:none}
+header.site .wrap{gap:8px;padding:0 12px}
+.logo{font-size:18px}
+.mnav{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
+.mnav a{color:#eaf2f0;padding:6px 6px;border-radius:8px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.mnav a:hover,.mnav a:active{background:var(--green2);color:#fff}
+.more-btn{display:inline-flex;align-items:center;gap:5px;background:var(--green2);border:1px solid #ffffff30;color:#fff;font-family:inherit;font-size:13.5px;font-weight:700;padding:7px 10px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.more-btn .chev{font-size:11px;transition:transform .25s ease}
+.more-btn[aria-expanded="true"]{background:var(--amberT);color:#231a00;border-color:transparent}
+.more-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.more-panel{display:block;position:absolute;top:60px;inset-inline:0;background:#fff;border-bottom:3px solid var(--amberT);box-shadow:0 22px 38px rgba(4,32,29,.25);padding:14px 16px 16px;z-index:49;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s ease,transform .22s ease,visibility .22s;pointer-events:none}
+.more-panel.open{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.more-panel a.mlink{display:flex;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:11px;color:var(--green);font-weight:700;font-size:14.5px;background:#fbfdfe;line-height:1.5}
+.more-panel a.mlink:hover,.more-panel a.mlink:active{background:#eef5f3}
+.more-panel .mquote{width:100%;margin-top:12px}
+.hero{padding:36px 0 34px}
+.pagehead{padding:28px 0 24px}
+section{padding:34px 0}
+article.post{padding:22px 18px}
+form.q,.calc{padding:20px 16px}
+}
+@media(max-width:400px){
+.logo{font-size:16px}
+.mnav a{font-size:12.5px;padding:6px 4px}
+.more-btn{font-size:12.5px;padding:6px 8px}
+header.site .wrap{gap:6px}
+}

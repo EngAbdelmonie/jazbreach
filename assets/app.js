@@ -113,6 +113,20 @@
       } else { goWa(); }
     });
   }
+  // mobile "More" panel (compact nav)
+  var moreBtn=document.querySelector('.more-btn');
+  var morePanel=document.querySelector('.more-panel');
+  if(moreBtn&&morePanel){
+    function closeMore(){morePanel.classList.remove('open');moreBtn.setAttribute('aria-expanded','false');}
+    moreBtn.addEventListener('click',function(e){e.stopPropagation();
+      var open=morePanel.classList.toggle('open');
+      moreBtn.setAttribute('aria-expanded',open?'true':'false');});
+    morePanel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMore);});
+    document.addEventListener('click',function(e){
+      if(morePanel.classList.contains('open')&&!e.target.closest('header.site'))closeMore();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMore();});
+    window.addEventListener('resize',function(){if(window.innerWidth>760)closeMore();});
+  }
   // PWA install buttons (footer + contact page)
   var deferredPrompt=null;
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;});
