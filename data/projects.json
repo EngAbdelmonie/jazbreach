@@ -54,8 +54,8 @@
   "status": "active",
   "name_ar": "دار ڤيو",
   "name_en": "DarView",
-  "audience_ar": "عملاء تصميم معماري وداخلي في مصر والسعودية (شقق، فلل، كافيهات).",
-  "audience_en": "Architectural and interior design clients in Egypt and Saudi Arabia (apartments, villas, cafés).",
+  "audience_ar": "عملاء تصميم معماري وداخلي في مصر والخليج (شقق، فلل، كافيهات).",
+  "audience_en": "Architectural and interior design clients in Egypt and the Gulf (apartments, villas, cafés).",
   "desc_ar": "خدمة تصميم معماري وداخلي بنموذج استقبال تفاعلي: استقبال طلبات وحاسبة وبريد رسمي مفعّل، ونسخة تجريبية (Demo) عامة تشرح التجربة.",
   "desc_en": "An architectural and interior design service with an interactive intake experience: request intake, a calculator and an activated official email, plus a public demo version that explains the experience.",
   "services_ar": [
