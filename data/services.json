@@ -665,8 +665,8 @@
    "Monitoring of basic comments and alerts for important ones",
    "A simple monthly deliverables report"
   ],
-  "price_ar": "1,499 ر.س/شهر منفردة — أو +999 ر.س إضافة لباقة قائمة",
-  "price_en": "SAR 1,499/month standalone — or +SAR 999 as an add-on to an existing package",
+  "price_ar": "1,199 ر.س/شهر منفردة — أو +999 ر.س إضافة لباقة قائمة",
+  "price_en": "SAR 1,199/month standalone — or +SAR 999 as an add-on to an existing package",
   "faqs_ar": [
    {
     "q": "ما الفرق بينها وبين إدارة السوشيال العادية؟",
@@ -745,8 +745,8 @@
    "Scheduled publishing and basic comment monitoring",
    "A monthly report on views and new subscribers"
   ],
-  "price_ar": "1,499 ر.س/شهر",
-  "price_en": "SAR 1,499/month",
+  "price_ar": "999 ر.س/شهر",
+  "price_en": "SAR 999/month",
   "faqs_ar": [
    {
     "q": "لماذا سعرها نصف باقة الريلز؟",
@@ -1069,8 +1069,8 @@
    "Identifying waste sources without sugar-coating",
    "A fix-priority list ranked by impact"
   ],
-  "price_ar": "499 ر.س مرة واحدة (يُخصم عند الاشتراك خلال 30 يومًا)",
-  "price_en": "SAR 499 one-off (deducted when you subscribe within 30 days)",
+  "price_ar": "299 ر.س مرة واحدة (يُخصم عند الاشتراك خلال 30 يومًا)",
+  "price_en": "SAR 299 one-off (deducted when you subscribe within 30 days)",
   "faqs_ar": [
    {
     "q": "هل التدقيق مجاني مثل التدقيق التسويقي؟",
